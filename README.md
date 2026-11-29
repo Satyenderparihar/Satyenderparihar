@@ -44,6 +44,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎁 2. Free LLM Tokens & Zero-Cost AI Routing (फ्री टोकन्स एवं AI राउटर्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**32-claude-code-skills-and-repos**](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ ⚡ 32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents | Python | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 | [**OmniRoute**](https://github.com/Satyenderparihar/OmniRoute) | ⚡ Universal Free AI Gateway — 1 Endpoint, 359 Providers (150+ Free), 1200+ Models with Auto-Fallback & 15-95% Token Compression. | TypeScript, Fastify, AI-Gateway, PWA | ![359 Providers](https://img.shields.io/badge/359%20Providers-00ff88?style=flat-square) |
 | [**Antigravity-Manager**](https://github.com/Satyenderparihar/Antigravity-Manager) | ⚡ Professional Antigravity Account Manager & Switcher — 1-Click Multi-Account Switch, Auto HTTP 429 Failover & Process Manager. | Rust, Tauri v2, React, TypeScript | ![Account Manager](https://img.shields.io/badge/Account%20Manager-00ff88?style=flat-square) |
 | [**antigravity-account-switcher**](https://github.com/Satyenderparihar/antigravity-account-switcher) | ⚡ Lightweight Antigravity Account Switcher Extension — Seamlessly cycle profiles upon quota limits, secure DPAPI credential vault. | TypeScript, VS Code Extension, OAuth | ![Account Switcher](https://img.shields.io/badge/Account%20Switcher-00e5ff?style=flat-square) |
@@ -59,6 +60,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🤖 3. AI Agents & Large Language Models (एआई एजेंट्स एवं एलएलएम)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**bang-motion**](https://github.com/Satyenderparihar/bang-motion) | ⚡ Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**maya2-native-indic-tts**](https://github.com/Satyenderparihar/maya2-native-indic-tts) | ⚡ Maya 2 Native: Open-Weight Streaming Indic TTS & Voice Cloning Suite for 11 Indian Languages + English | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**skillsclau.de**](https://github.com/Satyenderparihar/skillsclau.de) | ⚡ ⚡ Claude Skills Library (skillsclau.de) — 33,971+ skills for Claude Code, Antigravity & AI agents with 100% autonomous daily auto-sync. | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**rea**](https://github.com/Satyenderparihar/rea) | ⚡ Reverse engineer anything with agents, from app behavior down to native binaries. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
@@ -84,6 +86,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### ⚡ 4. Workflow Automation & Low-Code Pipelines (वर्कफ़्लो ऑटोमेशन)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**instagram-reels-auto-reply**](https://github.com/Satyenderparihar/instagram-reels-auto-reply) | ⚡ Open-source project. | Python | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
 | [**openreply**](https://github.com/Satyenderparihar/openreply) | 💬 100% Free Manychat Alternative — Instagram Comment-to-DM, Follow-Gate, Multi-Account & CTR-Tracked Link Automation. | TypeScript, Next.js, Prisma, Docker | ![Manychat Alt](https://img.shields.io/badge/Manychat%20Alt-00ff88?style=flat-square) |
 | [**instagram-agent-skill**](https://github.com/Satyenderparihar/instagram-agent-skill) | 📸 13 Claude Agent Skills for Instagram — 26 Proven Hook Formulas, Viral Reel Research, Caption Linter, Auto-Replies & Content Planner. | Python, Claude Skills, AI Agent | ![13 IG Skills](https://img.shields.io/badge/13%20IG%20Skills-00ff88?style=flat-square) |
 | [**Scout**](https://github.com/Satyenderparihar/Scout) | 🎯 Free Multi-Platform Lead Generation Tool — Scrapes Instagram, LinkedIn, TikTok & Twitch, extracts bio emails & verifies via SMTP. | Python, Lead Gen, Scraper | ![Lead Gen](https://img.shields.io/badge/Lead%20Gen-00ff88?style=flat-square) |
@@ -95,6 +98,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📝 5. Free Office Suites & Desktop Productivity (फ्री ऑफिस एवं प्रोडक्टिविटी टूल्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**reference-video-style-matcher**](https://github.com/Satyenderparihar/reference-video-style-matcher) | ⚡ 🎬 Reverse-Engineer Any Reference Video into Standalone Reusable AI Video Style Template Skills & 1-Click Auto Video Editor | Python | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
 | [**Satya-Anti-G-old**](https://github.com/Satyenderparihar/Satya-Anti-G-old) | ⚡ A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development. | Kotlin | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
 | [**wordcraft**](https://github.com/Satyenderparihar/wordcraft) | 📝 100% Free Pure Rust clean-room Microsoft Word alternative — Native .docx support, classic Ribbon UI, zero telemetry, lightning fast. | Rust, Native Win32, docx | ![MS Word Alt](https://img.shields.io/badge/MS%20Word%20Alt-00ff88?style=flat-square) |
 
@@ -136,9 +140,14 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**Draw.io-Claude-Skill-Package**](https://github.com/Satyenderparihar/Draw.io-Claude-Skill-Package) | ⚡ 22 deterministic Claude skills for Draw.io diagram generation | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**huashu-art-motion**](https://github.com/Satyenderparihar/huashu-art-motion) | ⚡ 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。 | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**vox-explainer-skill**](https://github.com/Satyenderparihar/vox-explainer-skill) | ⚡ A Claude Code skill that turns one topic prompt into a finished Vox-style explainer video. Script, keyframes, animation, voiceover, music, and local assembly — end to end. | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**4-hidden-ai-video-repos**](https://github.com/Satyenderparihar/4-hidden-ai-video-repos) | ⚡ ⚡ 4 Hidden Open-Source GitHub Repos for AI Video, Kinetic Motion Graphics, Vox Explainers & Vector Animation (Bang Motion, Vox Explainer, Huashu Art Motion, Claude Drawing) | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**software-replace-repos**](https://github.com/Satyenderparihar/software-replace-repos) | ⚡ ⚡ 7 Free Open-Source GitHub Repos that Replace Expensive Paid SaaS Tools (Notion, Loom, ElevenLabs, Semrush, Calendly, Higgsfield, Wispr Flow) | Shell | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**image-to-json-ad-generator**](https://github.com/Satyenderparihar/image-to-json-ad-generator) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**ai-model-compass**](https://github.com/Satyenderparihar/ai-model-compass) | ⚡ Open-source project. | HTML | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**Satya-Anti-G**](https://github.com/Satyenderparihar/Satya-Anti-G) | ⚡ Satyanarayan Antigravity Mobile IDE & AI Autonomous Studio | Kotlin | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**software-replace-repos**](https://github.com/Satyenderparihar/software-replace-repos) | ⚡ ⚡ 5 Open-Source GitHub Repos that Replace Expensive SaaS Tools (Semrush, ElevenLabs, Higgsfield, Wispr Flow, Notion) | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**maya2-native**](https://github.com/Satyenderparihar/maya2-native) | ⚡ Maya TTS: streaming Indic + English text-to-speech (inference engine) | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**WaEnhancer**](https://github.com/Satyenderparihar/WaEnhancer) | ⚡ WhatsApp tools for Android | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**WaEnhancerX**](https://github.com/Satyenderparihar/WaEnhancerX) | ⚡ WaEnhancer X - An open-source Xposed/LSPosed module for WhatsApp & WhatsApp Business with privacy tools, anti-delete, view-once media, Meta AI removal, and UI customization. | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
