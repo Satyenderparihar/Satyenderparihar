@@ -59,6 +59,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🤖 3. AI Agents & Large Language Models (एआई एजेंट्स एवं एलएलएम)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**maya2-native-indic-tts**](https://github.com/Satyenderparihar/maya2-native-indic-tts) | ⚡ Maya 2 Native: Open-Weight Streaming Indic TTS & Voice Cloning Suite for 11 Indian Languages + English | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**skillsclau.de**](https://github.com/Satyenderparihar/skillsclau.de) | ⚡ ⚡ Claude Skills Library (skillsclau.de) — 33,971+ skills for Claude Code, Antigravity & AI agents with 100% autonomous daily auto-sync. | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**rea**](https://github.com/Satyenderparihar/rea) | ⚡ Reverse engineer anything with agents, from app behavior down to native binaries. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**Agent-Reach**](https://github.com/Satyenderparihar/Agent-Reach) | 🤖 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
