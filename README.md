@@ -140,6 +140,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**gravitas**](https://github.com/Satyenderparihar/gravitas) | ⚡ Make Gemini code like Claude Models: read before writing, strict scope, evidence-backed completion, and zero fake done. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**Draw.io-Claude-Skill-Package**](https://github.com/Satyenderparihar/Draw.io-Claude-Skill-Package) | ⚡ 22 deterministic Claude skills for Draw.io diagram generation | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**huashu-art-motion**](https://github.com/Satyenderparihar/huashu-art-motion) | ⚡ 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。 | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**vox-explainer-skill**](https://github.com/Satyenderparihar/vox-explainer-skill) | ⚡ A Claude Code skill that turns one topic prompt into a finished Vox-style explainer video. Script, keyframes, animation, voiceover, music, and local assembly — end to end. | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
