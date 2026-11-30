@@ -60,6 +60,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🤖 3. AI Agents & Large Language Models (एआई एजेंट्स एवं एलएलएम)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**hermes-agent**](https://github.com/Satyenderparihar/hermes-agent) | ⚡ ⚡ 273 Free Tools, Skills, Cockpits & Plugins for Nous Research Hermes Agent (Multi-OS Vault: Mac, Windows, Mobile) | Shell | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
+| [**agency-agents**](https://github.com/Satyenderparihar/agency-agents) | ⚡ 🎭 Agency Agents: Build a Team from 200+ Open-Source AI Specialists (200+ AI Employee Roster for Claude Code, Cursor, Gemini & Antigravity) | Shell | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**bang-motion**](https://github.com/Satyenderparihar/bang-motion) | ⚡ Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**maya2-native-indic-tts**](https://github.com/Satyenderparihar/maya2-native-indic-tts) | ⚡ Maya 2 Native: Open-Weight Streaming Indic TTS & Voice Cloning Suite for 11 Indian Languages + English | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**skillsclau.de**](https://github.com/Satyenderparihar/skillsclau.de) | ⚡ ⚡ Claude Skills Library (skillsclau.de) — 33,971+ skills for Claude Code, Antigravity & AI agents with 100% autonomous daily auto-sync. | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
@@ -140,6 +142,13 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**duck-ai-privacy-chat-hub**](https://github.com/Satyenderparihar/duck-ai-privacy-chat-hub) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**hermes-17-skills-fresh-setup**](https://github.com/Satyenderparihar/hermes-17-skills-fresh-setup) | ⚡ ⚡ 17 Essential Skills to Install on a Fresh Hermes Setup (Charlie Hills Guide) - Multi-OS Mac, Windows, Mobile | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**telegram-skills-sync**](https://github.com/Satyenderparihar/telegram-skills-sync) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**ytb-edit-kit**](https://github.com/Satyenderparihar/ytb-edit-kit) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**faceless-shorts-skill**](https://github.com/Satyenderparihar/faceless-shorts-skill) | ⚡ Open-source project. | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**raw-video-to-vox-mixed-media**](https://github.com/Satyenderparihar/raw-video-to-vox-mixed-media) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**ffmpeg-skill**](https://github.com/Satyenderparihar/ffmpeg-skill) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**gravitas**](https://github.com/Satyenderparihar/gravitas) | ⚡ Make Gemini code like Claude Models: read before writing, strict scope, evidence-backed completion, and zero fake done. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**Draw.io-Claude-Skill-Package**](https://github.com/Satyenderparihar/Draw.io-Claude-Skill-Package) | ⚡ 22 deterministic Claude skills for Draw.io diagram generation | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**huashu-art-motion**](https://github.com/Satyenderparihar/huashu-art-motion) | ⚡ 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。 | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
