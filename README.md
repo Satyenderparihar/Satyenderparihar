@@ -144,6 +144,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**roblox-style-video-skill**](https://github.com/Satyenderparihar/roblox-style-video-skill) | ⚡ Open-source project. | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**duck-ai-privacy-chat-hub**](https://github.com/Satyenderparihar/duck-ai-privacy-chat-hub) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**hermes-17-skills-fresh-setup**](https://github.com/Satyenderparihar/hermes-17-skills-fresh-setup) | ⚡ ⚡ 17 Essential Skills to Install on a Fresh Hermes Setup (Charlie Hills Guide) - Multi-OS Mac, Windows, Mobile | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**telegram-skills-sync**](https://github.com/Satyenderparihar/telegram-skills-sync) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
