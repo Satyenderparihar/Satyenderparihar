@@ -61,6 +61,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🤖 3. AI Agents & Large Language Models (एआई एजेंट्स एवं एलएलएम)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**awesome-claude-video-skills**](https://github.com/Satyenderparihar/awesome-claude-video-skills) | ⚡ Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**hermes-agent**](https://github.com/Satyenderparihar/hermes-agent) | ⚡ ⚡ 273 Free Tools, Skills, Cockpits & Plugins for Nous Research Hermes Agent (Multi-OS Vault: Mac, Windows, Mobile) | Shell | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**agency-agents**](https://github.com/Satyenderparihar/agency-agents) | ⚡ 🎭 Agency Agents: Build a Team from 200+ Open-Source AI Specialists (200+ AI Employee Roster for Claude Code, Cursor, Gemini & Antigravity) | Shell | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**bang-motion**](https://github.com/Satyenderparihar/bang-motion) | ⚡ Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
@@ -101,8 +102,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📝 5. Free Office Suites & Desktop Productivity (फ्री ऑफिस एवं प्रोडक्टिविटी टूल्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**reference-video-style-matcher**](https://github.com/Satyenderparihar/reference-video-style-matcher) | ⚡ 🎬 Reverse-Engineer Any Reference Video into Standalone Reusable AI Video Style Template Skills & 1-Click Auto Video Editor | Python | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
 | [**Satya-Anti-G-old**](https://github.com/Satyenderparihar/Satya-Anti-G-old) | ⚡ A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development. | Kotlin | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
+| [**reference-video-style-matcher**](https://github.com/Satyenderparihar/reference-video-style-matcher) | ⚡ 🎬 Reverse-Engineer Any Reference Video into Standalone Reusable AI Video Style Template Skills & 1-Click Auto Video Editor | Python | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
 | [**wordcraft**](https://github.com/Satyenderparihar/wordcraft) | 📝 100% Free Pure Rust clean-room Microsoft Word alternative — Native .docx support, classic Ribbon UI, zero telemetry, lightning fast. | Rust, Native Win32, docx | ![MS Word Alt](https://img.shields.io/badge/MS%20Word%20Alt-00ff88?style=flat-square) |
 
 ---
