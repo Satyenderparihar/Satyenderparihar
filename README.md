@@ -44,6 +44,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎁 2. Free LLM Tokens & Zero-Cost AI Routing (फ्री टोकन्स एवं AI राउटर्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**claude-code-templates**](https://github.com/Satyenderparihar/claude-code-templates) | ⚡ Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods | Multi-Stack | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 | [**antiglaude-claude-code-bridge**](https://github.com/Satyenderparihar/antiglaude-claude-code-bridge) | ⚡ Multi-OS Claude Code CLI <-> Google Antigravity Local Bridge (from sksarvesh007/antiglaude & @baqar.dev Reel) | Python | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 | [**32-claude-code-skills-and-repos**](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ ⚡ 32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents | Python | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 | [**OmniRoute**](https://github.com/Satyenderparihar/OmniRoute) | ⚡ Universal Free AI Gateway — 1 Endpoint, 359 Providers (150+ Free), 1200+ Models with Auto-Fallback & 15-95% Token Compression. | TypeScript, Fastify, AI-Gateway, PWA | ![359 Providers](https://img.shields.io/badge/359%20Providers-00ff88?style=flat-square) |
