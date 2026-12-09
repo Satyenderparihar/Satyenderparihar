@@ -88,7 +88,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📝 5. Free Office Suites & Desktop Productivity (फ्री ऑफिस एवं प्रोडक्टिविटी टूल्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**reference-video-style-matcher**](https://github.com/Satyenderparihar/reference-video-style-matcher) | ⚡ 🎬 Reverse-Engineer Any Reference Video into Standalone Reusable AI Video Style Template Skills & 1-Click Auto Video Editor | Python | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
 | [**wordcraft**](https://github.com/Satyenderparihar/wordcraft) | 📝 100% Free Pure Rust clean-room Microsoft Word alternative — Native .docx support, classic Ribbon UI, zero telemetry, lightning fast. | Rust, Native Win32, docx | ![MS Word Alt](https://img.shields.io/badge/MS%20Word%20Alt-00ff88?style=flat-square) |
 
 ---
@@ -100,12 +99,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**build-your-own-x**](https://github.com/Satyenderparihar/build-your-own-x) | 🛠️ Master software engineering by recreating step-by-step your favorite technologies (Git, Docker, OS, DB, etc.) from scratch. | Markdown, Hands-on CS | ![Build from Scratch](https://img.shields.io/badge/Build%20from%20Scratch-ff007f?style=flat-square) |
 | [**project-guidelines**](https://github.com/Satyenderparihar/project-guidelines) | 📐 Comprehensive set of engineering best practices, project architecture standards & clean code conventions. | Engineering Standards, JS/TS | ![Best Practices](https://img.shields.io/badge/Best%20Practices-00ff88?style=flat-square) |
 | [**javascript-algorithms**](https://github.com/Satyenderparihar/javascript-algorithms) | ⚡ Algorithms & data structures implemented in JavaScript with deep explanations, complexity analysis & visual aids. | JavaScript, Algorithms, DSA | ![Algorithms](https://img.shields.io/badge/Algorithms-ffd700?style=flat-square) |
-| [**the-art-of-command-line**](https://github.com/Satyenderparihar/the-art-of-command-line) | 💻 Master the command line, in one page — essential Linux, macOS & Unix terminal techniques every engineer must know. | Bash, Shell, CLI | ![Terminal Mastery](https://img.shields.io/badge/Terminal%20Mastery-00e5ff?style=flat-square) |
-| [**awesome**](https://github.com/Satyenderparihar/awesome) | 😎 Definitive curated list of awesome frameworks, libraries, developer tools and programming environments. | Markdown, Curated Links | ![Awesome Curated](https://img.shields.io/badge/Awesome%20Curated-ffd700?style=flat-square) |
-| [**coding-interview-university**](https://github.com/Satyenderparihar/coding-interview-university) | 🎓 Complete multi-month computer science study curriculum to crack top engineering & FAANG interviews. | CS Fundamentals, Multi-Stack | ![CS Curriculum](https://img.shields.io/badge/CS%20Curriculum-7928ca?style=flat-square) |
-| [**free-programming-books**](https://github.com/Satyenderparihar/free-programming-books) | 📚 Curated directory of thousands of free programming books, courses, cheatsheets & CS literature in every language. | Open Directory, Books | ![Books & Courses](https://img.shields.io/badge/Books%20%26%20Courses-ffd700?style=flat-square) |
-| [**system-design-primer**](https://github.com/Satyenderparihar/system-design-primer) | 🏛️ Master large-scale distributed system design. Comprehensive interview prep & real-world architectures. | Python, Distributed Systems | ![System Design](https://img.shields.io/badge/System%20Design-00ff88?style=flat-square) |
-| [**developer-roadmap**](https://github.com/Satyenderparihar/developer-roadmap) | 🧭 Interactive community-driven developer roadmaps, study plans and guides for modern software engineers. | TypeScript, React, Guides | ![Roadmaps](https://img.shields.io/badge/Roadmaps-00e5ff?style=flat-square) |
 
 ---
 
