@@ -118,14 +118,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**TextFieldEffects**](https://github.com/Satyenderparihar/TextFieldEffects) | ⚡ Custom UITextFields effects inspired by Codrops, built using Swift | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**mac-precision-touchpad**](https://github.com/Satyenderparihar/mac-precision-touchpad) | ⚡ Windows Precision Touchpad Driver Implementation for Apple MacBook / Magic Trackpad | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**VideoRepoClonerApp**](https://github.com/Satyenderparihar/VideoRepoClonerApp) | ⚡ 📱 Android App: scan Instagram/YouTube videos & clone GitHub repos with 1-click delete — No 20MB limit! | HTML | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**image-to-json-ad-generator**](https://github.com/Satyenderparihar/image-to-json-ad-generator) | ⚡ 🎨 AI-Powered Image-to-JSON Ad Creative & Structured Prompt Generator. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**4-hidden-ai-video-repos**](https://github.com/Satyenderparihar/4-hidden-ai-video-repos) | ⚡ ⚡ 4 Hidden Open-Source GitHub Repos for AI Video, Kinetic Motion Graphics, Vox Explainers & Vector Animation (Bang Motion, Vox Explainer, Huashu Art Motion, Claude Drawing) | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**chat-remotion-gold-video-skill**](https://github.com/Satyenderparihar/chat-remotion-gold-video-skill) | ⚡ ✨ Remotion Gold-Standard Programmatic Video & Motion Graphics Skill Package. | Batchfile | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**chat-satya-studio-install-all**](https://github.com/Satyenderparihar/chat-satya-studio-install-all) | ⚡ 🚀 1-Click Cross-Platform Installer & Sync Bundle for Satyanarayan Mobile & Desktop Studio. | Batchfile | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**raw-video-to-vox-mixed-media**](https://github.com/Satyenderparihar/raw-video-to-vox-mixed-media) | ⚡ 📰 Transform Raw Talking-Head Video into Vox-Style Mixed-Media Paper Collage Explainers. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
 ---
 
