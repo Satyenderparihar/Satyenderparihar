@@ -44,8 +44,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎁 2. Free LLM Tokens & Zero-Cost AI Routing (फ्री टोकन्स एवं AI राउटर्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**claude-code-templates**](https://github.com/Satyenderparihar/claude-code-templates) | ⚡ Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods | Multi-Stack | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
-| [**antiglaude-claude-code-bridge**](https://github.com/Satyenderparihar/antiglaude-claude-code-bridge) | ⚡ Multi-OS Claude Code CLI <-> Google Antigravity Local Bridge (from sksarvesh007/antiglaude & @baqar.dev Reel) | Python | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 | [**32-claude-code-skills-and-repos**](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ ⚡ 32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents | Python | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 | [**OmniRoute**](https://github.com/Satyenderparihar/OmniRoute) | ⚡ Universal Free AI Gateway — 1 Endpoint, 359 Providers (150+ Free), 1200+ Models with Auto-Fallback & 15-95% Token Compression. | TypeScript, Fastify, AI-Gateway, PWA | ![359 Providers](https://img.shields.io/badge/359%20Providers-00ff88?style=flat-square) |
 | [**headroom**](https://github.com/Satyenderparihar/headroom) | ⚡ AI Prompt & Context Compression Engine for Claude Code — Compresses tool outputs, diffs & logs to save millions of tokens. | Rust, Python, Proxy, MCP | ![Token Saver](https://img.shields.io/badge/Token%20Saver-00ff88?style=flat-square) |
@@ -80,8 +78,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**openreply**](https://github.com/Satyenderparihar/openreply) | 💬 100% Free Manychat Alternative — Instagram Comment-to-DM, Follow-Gate, Multi-Account & CTR-Tracked Link Automation. | TypeScript, Next.js, Prisma, Docker | ![Manychat Alt](https://img.shields.io/badge/Manychat%20Alt-00ff88?style=flat-square) |
 | [**instagram-agent-skill**](https://github.com/Satyenderparihar/instagram-agent-skill) | 📸 13 Claude Agent Skills for Instagram — 26 Proven Hook Formulas, Viral Reel Research, Caption Linter, Auto-Replies & Content Planner. | Python, Claude Skills, AI Agent | ![13 IG Skills](https://img.shields.io/badge/13%20IG%20Skills-00ff88?style=flat-square) |
 | [**Scout**](https://github.com/Satyenderparihar/Scout) | 🎯 Free Multi-Platform Lead Generation Tool — Scrapes Instagram, LinkedIn, TikTok & Twitch, extracts bio emails & verifies via SMTP. | Python, Lead Gen, Scraper | ![Lead Gen](https://img.shields.io/badge/Lead%20Gen-00ff88?style=flat-square) |
-| [**n8n-workflows**](https://github.com/Satyenderparihar/n8n-workflows) | 🐳 Enterprise-grade automated pipeline suite with custom Docker containers, Python API server & background jobs. | Docker, Python, FastAPI, n8n | ![Engine](https://img.shields.io/badge/Engine-00e5ff?style=flat-square) |
-| [**n8n-workflow-templates**](https://github.com/Satyenderparihar/n8n-workflow-templates) | ⚡ Production-ready n8n workflow automation templates for AI agents, multi-model LLMs, webhooks & CRM sync. | n8n, Webhooks, REST APIs, JSON | ![Templates](https://img.shields.io/badge/Templates-00ff88?style=flat-square) |
 
 ---
 
