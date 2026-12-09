@@ -145,7 +145,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
 | [**shadow-puppet-theatre**](https://github.com/Satyenderparihar/shadow-puppet-theatre) | ⚡ Open-source project. | HTML | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**roblox-style-video-skill**](https://github.com/Satyenderparihar/roblox-style-video-skill) | ⚡ Open-source project. | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**duck-ai-privacy-chat-hub**](https://github.com/Satyenderparihar/duck-ai-privacy-chat-hub) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**telegram-skills-sync**](https://github.com/Satyenderparihar/telegram-skills-sync) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**ytb-edit-kit**](https://github.com/Satyenderparihar/ytb-edit-kit) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
