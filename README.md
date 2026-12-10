@@ -34,7 +34,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 
 > *नीचे सभी उपयोगी रिपोजिटरीज़ को उनकी विशेषज्ञता और डोमेन के आधार पर 7 मुख्य श्रेणियों में व्यवस्थित किया गया है (Auto-Synced via GitHub Actions):*
 
-### 🎯 1. AI Skills & 1-Click Agent Packs (AI स्किल्स)
+### 1. AI Skills (AI स्किल्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
 | [**genius-trading-wallah-ai-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-ai-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
