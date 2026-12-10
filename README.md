@@ -43,15 +43,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ---
 
 
-### 📈 Trading, Fintech & AI Agents (ट्रेडिंग एवं एजेंट्स)
-
-| Repository | Description & Highlights | Core Stack | Status |
-| :--- | :--- | :---: | :---: |
-| [32-claude-code-skills-and-repos](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ **32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents** — 1-Click AntiGem Install! | SKILL.md, MCP | 🟢 Active |
-| [**Genius-Trading-Wallah**](https://github.com/Satyenderparihar/Genius-Trading-Wallah) | 🏛️ 100% Free Indian Stock Market, Forex, F&O & SMC Masterclass (880+ Lessons, Cheat Sheets & Pine Scripts). | Markdown, MkDocs, Pine Script v5 | ![Flagship](https://img.shields.io/badge/Flagship-00ff88?style=flat-square) |
-| [**Connect-Claude-to-Trading-view-**](https://github.com/Satyenderparihar/Connect-Claude-to-Trading-view-) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
-| [**500-AI-Agents-Projects**](https://github.com/Satyenderparihar/500-AI-Agents-Projects) | ⚡ The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more. | Multi-Stack | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
-
 ### 🎁 2. Free LLM Tokens & Zero-Cost AI Routing (फ्री टोकन्स एवं AI राउटर्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
@@ -256,6 +247,15 @@ The market is drawn to FVGs like a magnet. When the price retraces back into thi
 <p align="center">
   <sub>© 2026 <b>Genius Trading Wallah</b>. Designed for Precision, Discipline & Consistency.</sub>
 </p>
+
+### 📈 9. Trading, Fintech & AI Agents (ट्रेडिंग एवं एजेंट्स)
+
+| Repository | Description & Highlights | Core Stack | Status |
+| :--- | :--- | :---: | :---: |
+| [32-claude-code-skills-and-repos](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ **32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents** — 1-Click AntiGem Install! | SKILL.md, MCP | 🟢 Active |
+| [**Genius-Trading-Wallah**](https://github.com/Satyenderparihar/Genius-Trading-Wallah) | 🏛️ 100% Free Indian Stock Market, Forex, F&O & SMC Masterclass (880+ Lessons, Cheat Sheets & Pine Scripts). | Markdown, MkDocs, Pine Script v5 | ![Flagship](https://img.shields.io/badge/Flagship-00ff88?style=flat-square) |
+| [**Connect-Claude-to-Trading-view-**](https://github.com/Satyenderparihar/Connect-Claude-to-Trading-view-) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**500-AI-Agents-Projects**](https://github.com/Satyenderparihar/500-AI-Agents-Projects) | ⚡ The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more. | Multi-Stack | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 
 ### 📦 Additional Repositories & Tools (अन्य टूल्स एवं रिपोजिटरीज़)
 
