@@ -37,6 +37,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 1. AI Skills (AI स्किल्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**genius-trading-wallah-ai-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-ai-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**genius-trading-wallah-video-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-video-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 
 ---
 
