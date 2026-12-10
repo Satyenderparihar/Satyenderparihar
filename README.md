@@ -34,14 +34,17 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 
 > *नीचे सभी उपयोगी रिपोजिटरीज़ को उनकी विशेषज्ञता और डोमेन के आधार पर 7 मुख्य श्रेणियों में व्यवस्थित किया गया है (Auto-Synced via GitHub Actions):*
 
-### 1. AI Skills (AI स्किल्स)
+### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**video-editor-with-genius-trading-wallah**](https://github.com/Satyenderparihar/video-editor-with-genius-trading-wallah) | ⚡ Open-source project. | Batchfile | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**genius-trading-wallah-ai-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-ai-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**genius-trading-wallah-video-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-video-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**Genius-Trading-Wallah**](https://github.com/Satyenderparihar/Genius-Trading-Wallah) | 🏛️ 100% Free Indian Stock Market, Forex, F&O & SMC Masterclass (880+ Lessons, Cheat Sheets & Pine Scripts). | Markdown, MkDocs, Pine Script v5 | ![Flagship](https://img.shields.io/badge/Flagship-00ff88?style=flat-square) |
+| [**Connect-Claude-to-Trading-view-**](https://github.com/Satyenderparihar/Connect-Claude-to-Trading-view-) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**500-AI-Agents-Projects**](https://github.com/Satyenderparihar/500-AI-Agents-Projects) | ⚡ The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more. | Multi-Stack | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 
 ---
-
 
 ### 🎁 2. Free LLM Tokens & Zero-Cost AI Routing (फ्री टोकन्स एवं AI राउटर्स)
 | Repository | Description & Highlights | Core Stack | Status |
@@ -49,6 +52,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**OmniRoute**](https://github.com/Satyenderparihar/OmniRoute) | ⚡ Universal Free AI Gateway — 1 Endpoint, 359 Providers (150+ Free), 1200+ Models with Auto-Fallback & 15-95% Token Compression. | TypeScript, Fastify, AI-Gateway, PWA | ![359 Providers](https://img.shields.io/badge/359%20Providers-00ff88?style=flat-square) |
 | [**headroom**](https://github.com/Satyenderparihar/headroom) | ⚡ AI Prompt & Context Compression Engine for Claude Code — Compresses tool outputs, diffs & logs to save millions of tokens. | Rust, Python, Proxy, MCP | ![Token Saver](https://img.shields.io/badge/Token%20Saver-00ff88?style=flat-square) |
 | [**freellmapi**](https://github.com/Satyenderparihar/freellmapi) | ⚡ 7.4 Billion free tokens/month router across 34 free providers & 635 endpoints behind one OpenAI-compatible /v1 endpoint. | TypeScript, Node.js, Fastify, Docker | ![7.4B Tokens](https://img.shields.io/badge/7.4B%20Tokens-00ff88?style=flat-square) |
+| [**32-claude-code-skills-and-repos**](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ ⚡ 32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents | Python | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 
 ---
 
@@ -56,10 +60,11 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
 | [**Roo-Code**](https://github.com/Satyenderparihar/Roo-Code) | 👥 AI Developer Team in Code Editor — Multi-agent roles (Architect, Code, Debug, Custom Modes) working together autonomously. | TypeScript, VS Code Extension, Multi-Agent | ![AI Dev Team](https://img.shields.io/badge/AI%20Dev%20Team-ff007f?style=flat-square) |
+| [**replica-skill**](https://github.com/Satyenderparihar/replica-skill) | ⚡ Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**rea**](https://github.com/Satyenderparihar/rea) | ⚡ Reverse engineer anything with agents, from app behavior down to native binaries. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**ralph**](https://github.com/Satyenderparihar/ralph) | 🔄 Autonomous AI Agent Loop — Runs AI coding assistants repeatedly with clean contexts until all PRD specification tasks are 100% complete. | Shell, Python, Autonomous Loop, Git | ![Ralph Loop](https://img.shields.io/badge/Ralph%20Loop-7928ca?style=flat-square) |
-| [**open-dot**](https://github.com/Satyenderparihar/open-dot) | 🤖 Open-source personal AI agents that work on their own, on their own computers. Mac app, OpenAI + Composio. | TypeScript | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**one-skill-to-rule-them-all**](https://github.com/Satyenderparihar/one-skill-to-rule-them-all) | 👁️ Task Observer & Meta-Skill for Claude Code — Observes coding workflows, captures corrections, and auto-generates custom skills for repeated tasks. | TypeScript, Meta-Skill, Agent Loop | ![Task Observer](https://img.shields.io/badge/Task%20Observer-ff007f?style=flat-square) |
+| [**open-dot**](https://github.com/Satyenderparihar/open-dot) | 🤖 Open-source personal AI agents that work on their own, on their own computers. Mac app, OpenAI + Composio. | TypeScript | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**hermes-agent**](https://github.com/Satyenderparihar/hermes-agent) | ⚡ ⚡ 273 Free Tools, Skills, Cockpits & Plugins for Nous Research Hermes Agent (Multi-OS Vault: Mac, Windows, Mobile) | Shell | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**get-shit-done**](https://github.com/Satyenderparihar/get-shit-done) | ⚡ Spec-Driven Development & Context Engineering Framework — Combats context rot in large projects with phased planning & verification. | TypeScript, Meta-Prompting, Spec-Driven | ![GSD Framework](https://img.shields.io/badge/GSD%20Framework-7928ca?style=flat-square) |
 | [**claude-mem**](https://github.com/Satyenderparihar/claude-mem) | 🧠 Persistent Context & Long-Term Memory for Claude Code & AI Coding Agents — Captures session actions & automatically injects past context. | TypeScript, AI Memory, Vector DB | ![Memory Agent](https://img.shields.io/badge/Memory%20Agent-7928ca?style=flat-square) |
@@ -68,8 +73,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**awesome-llm-apps-Ai-Agents**](https://github.com/Satyenderparihar/awesome-llm-apps-Ai-Agents) | 🤖 Curated collection of cutting-edge AI Agent architectures, autonomous reasoning loops & multi-agent systems. | Python, LangChain, CrewAI, AutoGen | ![Curated](https://img.shields.io/badge/Curated-00e5ff?style=flat-square) |
 | [**awesome-claude-video-skills**](https://github.com/Satyenderparihar/awesome-claude-video-skills) | ⚡ Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文. | Multi-Stack | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**ai-model-compass**](https://github.com/Satyenderparihar/ai-model-compass) | ⚡ 🧭 Interactive AI Model Comparison, Pricing & Capability Compass Dashboard. | HTML | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
-| [**Agent-Reach**](https://github.com/Satyenderparihar/Agent-Reach) | 🤖 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 | [**agency-agents**](https://github.com/Satyenderparihar/agency-agents) | ⚡ 🎭 Agency Agents: Build a Team from 200+ Open-Source AI Specialists (200+ AI Employee Roster for Claude Code, Cursor, Gemini & Antigravity) | Shell | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
+| [**Agent-Reach**](https://github.com/Satyenderparihar/Agent-Reach) | 🤖 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. | Python | ![AI-Agent](https://img.shields.io/badge/AI-Agent-7928ca?style=flat-square) |
 
 ---
 
@@ -80,8 +85,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**ytb-edit-kit**](https://github.com/Satyenderparihar/ytb-edit-kit) | ⚡ 🎞️ High-Retention YouTube Video Editing & FFmpeg Automation Toolkit. | Python | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
 | [**Scout**](https://github.com/Satyenderparihar/Scout) | 🎯 Free Multi-Platform Lead Generation Tool — Scrapes Instagram, LinkedIn, TikTok & Twitch, extracts bio emails & verifies via SMTP. | Python, Lead Gen, Scraper | ![Lead Gen](https://img.shields.io/badge/Lead%20Gen-00ff88?style=flat-square) |
 | [**openreply**](https://github.com/Satyenderparihar/openreply) | 💬 100% Free Manychat Alternative — Instagram Comment-to-DM, Follow-Gate, Multi-Account & CTR-Tracked Link Automation. | TypeScript, Next.js, Prisma, Docker | ![Manychat Alt](https://img.shields.io/badge/Manychat%20Alt-00ff88?style=flat-square) |
-| [**instagram-agent-skill**](https://github.com/Satyenderparihar/instagram-agent-skill) | 📸 13 Claude Agent Skills for Instagram — 26 Proven Hook Formulas, Viral Reel Research, Caption Linter, Auto-Replies & Content Planner. | Python, Claude Skills, AI Agent | ![13 IG Skills](https://img.shields.io/badge/13%20IG%20Skills-00ff88?style=flat-square) |
 | [**instagram-reels-auto-reply**](https://github.com/Satyenderparihar/instagram-reels-auto-reply) | ⚡ 💬 Automated Instagram Reels Comment-to-DM & Engagement Reply Engine. | Python | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
+| [**instagram-agent-skill**](https://github.com/Satyenderparihar/instagram-agent-skill) | 📸 13 Claude Agent Skills for Instagram — 26 Proven Hook Formulas, Viral Reel Research, Caption Linter, Auto-Replies & Content Planner. | Python, Claude Skills, AI Agent | ![13 IG Skills](https://img.shields.io/badge/13%20IG%20Skills-00ff88?style=flat-square) |
 | [**chat-satya-studio-devanagari-video**](https://github.com/Satyenderparihar/chat-satya-studio-devanagari-video) | ⚡ 🎬 Automated Devanagari (Hindi) Video Production & HarfBuzz Caption Pipeline for Satyanarayan Studio. | Batchfile | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
 
 ---
@@ -97,8 +102,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎓 6. Computer Science, System Design & Developer Roadmaps (सॉफ्टवेयर इंजीनियरिंग एवं रोडमैप्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**project-guidelines**](https://github.com/Satyenderparihar/project-guidelines) | 📐 Comprehensive set of engineering best practices, project architecture standards & clean code conventions. | Engineering Standards, JS/TS | ![Best Practices](https://img.shields.io/badge/Best%20Practices-00ff88?style=flat-square) |
 | [**public-apis**](https://github.com/Satyenderparihar/public-apis) | 🌐 World's largest collective list of free developer APIs for web development, software engineering & app integration. | REST APIs, Open Data | ![Public APIs](https://img.shields.io/badge/Public%20APIs-00e5ff?style=flat-square) |
+| [**project-guidelines**](https://github.com/Satyenderparihar/project-guidelines) | 📐 Comprehensive set of engineering best practices, project architecture standards & clean code conventions. | Engineering Standards, JS/TS | ![Best Practices](https://img.shields.io/badge/Best%20Practices-00ff88?style=flat-square) |
 | [**javascript-algorithms**](https://github.com/Satyenderparihar/javascript-algorithms) | ⚡ Algorithms & data structures implemented in JavaScript with deep explanations, complexity analysis & visual aids. | JavaScript, Algorithms, DSA | ![Algorithms](https://img.shields.io/badge/Algorithms-ffd700?style=flat-square) |
 | [**build-your-own-x**](https://github.com/Satyenderparihar/build-your-own-x) | 🛠️ Master software engineering by recreating step-by-step your favorite technologies (Git, Docker, OS, DB, etc.) from scratch. | Markdown, Hands-on CS | ![Build from Scratch](https://img.shields.io/badge/Build%20from%20Scratch-ff007f?style=flat-square) |
 
@@ -107,8 +112,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📚 7. Open Directories & Knowledge Libraries (रिसोर्सेज एवं नॉलेज हब्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**Websites-Scrapers**](https://github.com/Satyenderparihar/Websites-Scrapers) | ⚡ 🌐 Automated YouTube Websites & AI Tools Directory Scrapers — Categorized, Deduplicated & Auto-Synced | Python | ![Resources](https://img.shields.io/badge/Resources-ffd700?style=flat-square) |
 | [**Websites-Scrapes-Manually**](https://github.com/Satyenderparihar/Websites-Scrapes-Manually) | ⚡ 🌐 Curated Directory of Useful Websites, Media Streaming & Web Tools (Categorized & Deduplicated) | Python | ![Resources](https://img.shields.io/badge/Resources-ffd700?style=flat-square) |
+| [**Websites-Scrapers**](https://github.com/Satyenderparihar/Websites-Scrapers) | ⚡ 🌐 Automated YouTube Websites & AI Tools Directory Scrapers — Categorized, Deduplicated & Auto-Synced | Python | ![Resources](https://img.shields.io/badge/Resources-ffd700?style=flat-square) |
 | [**Useful-Websites**](https://github.com/Satyenderparihar/Useful-Websites) | 🌐 Hand-curated directory of essential developer tools, free API suites, design resources & utilities. | Markdown, Curated Links | ![Directory](https://img.shields.io/badge/Directory-ffd700?style=flat-square) |
 | [**Android-Tools**](https://github.com/Satyenderparihar/Android-Tools) | ⚡ 📱 Curated & Categorized Android Power-User Tools, App Patchers, CarPlay Receivers & APK Builders | Kotlin | ![Resources](https://img.shields.io/badge/Resources-ffd700?style=flat-square) |
 
