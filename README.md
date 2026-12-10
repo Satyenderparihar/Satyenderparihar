@@ -39,11 +39,17 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 |---|---|---|:---:|
 | [**genius-trading-wallah-ai-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-ai-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**genius-trading-wallah-video-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-video-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+
+---
+
+
+### 📈 Trading, Fintech & AI Agents (ट्रेडिंग एवं एजेंट्स)
+
+| Repository | Description & Highlights | Core Stack | Status |
+| :--- | :--- | :---: | :---: |
 | [**Genius-Trading-Wallah**](https://github.com/Satyenderparihar/Genius-Trading-Wallah) | 🏛️ 100% Free Indian Stock Market, Forex, F&O & SMC Masterclass (880+ Lessons, Cheat Sheets & Pine Scripts). | Markdown, MkDocs, Pine Script v5 | ![Flagship](https://img.shields.io/badge/Flagship-00ff88?style=flat-square) |
 | [**Connect-Claude-to-Trading-view-**](https://github.com/Satyenderparihar/Connect-Claude-to-Trading-view-) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**500-AI-Agents-Projects**](https://github.com/Satyenderparihar/500-AI-Agents-Projects) | ⚡ The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more. | Multi-Stack | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
-
----
 
 ### 🎁 2. Free LLM Tokens & Zero-Cost AI Routing (फ्री टोकन्स एवं AI राउटर्स)
 | Repository | Description & Highlights | Core Stack | Status |
