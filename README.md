@@ -34,7 +34,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 
 > *नीचे सभी उपयोगी रिपोजिटरीज़ को उनकी विशेषज्ञता और डोमेन के आधार पर 7 मुख्य श्रेणियों में व्यवस्थित किया गया है (Auto-Synced via GitHub Actions):*
 
-### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
+### 📈 1. Trading Courses, AI Skills & Fintech Systems (ट्रेडिंग, स्किल्स एवं फिनटेक)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
 | [**genius-trading-wallah-ai-skills**](https://github.com/Satyenderparihar/genius-trading-wallah-ai-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
