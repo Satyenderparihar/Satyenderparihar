@@ -58,7 +58,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**headroom**](https://github.com/Satyenderparihar/headroom) | ⚡ AI Prompt & Context Compression Engine for Claude Code — Compresses tool outputs, diffs & logs to save millions of tokens. | Rust, Python, Proxy, MCP | ![Token Saver](https://img.shields.io/badge/Token%20Saver-00ff88?style=flat-square) |
 | [**freellmapi**](https://github.com/Satyenderparihar/freellmapi) | ⚡ 7.4 Billion free tokens/month router across 34 free providers & 635 endpoints behind one OpenAI-compatible /v1 endpoint. | TypeScript, Node.js, Fastify, Docker | ![7.4B Tokens](https://img.shields.io/badge/7.4B%20Tokens-00ff88?style=flat-square) |
 | [**OmniRoute**](https://github.com/Satyenderparihar/OmniRoute) | ⚡ Universal Free AI Gateway — 1 Endpoint, 359 Providers (150+ Free), 1200+ Models with Auto-Fallback & 15-95% Token Compression. | TypeScript, Fastify, AI-Gateway, PWA | ![359 Providers](https://img.shields.io/badge/359%20Providers-00ff88?style=flat-square) |
-| [**32-claude-code-skills-and-repos**](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ ⚡ 32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents | Python | ![AI Router](https://img.shields.io/badge/AI%20Router-00ff88?style=flat-square) |
 
 ---
 
