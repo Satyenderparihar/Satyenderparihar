@@ -251,3 +251,13 @@ The market is drawn to FVGs like a magnet. When the price retraces back into thi
 <p align="center">
   <sub>© 2026 <b>Genius Trading Wallah</b>. Designed for Precision, Discipline & Consistency.</sub>
 </p>
+
+### 📦 Additional Repositories & Tools (अन्य टूल्स एवं रिपोजिटरीज़)
+
+| Repository | Description & Highlights | Status |
+| :--- | :--- | :---: |
+| [deleted](https://github.com/Satyenderparihar/deleted) | Open-source repository & automation toolkit. | 🟢 Active |
+| [Satyanarayan-Studio-Automation](https://github.com/Satyenderparihar/Satyanarayan-Studio-Automation) | 🎬 Satyanarayan Studio Automation: Master Autonomous Video Production, Kinetic Typography, Google Flow AI Generation & 152 Pro Skills | 🟢 Active |
+| [antigravity-master-rules-skills](https://github.com/Satyenderparihar/antigravity-master-rules-skills) | 🛡️ Master Rules, System Prompts & Production Skills Vault for Antigravity Autonomous Agents. | 🟢 Active |
+| [Genius-Book-Topic-Editor](https://github.com/Satyenderparihar/Genius-Book-Topic-Editor) | Genius Trading Wallah - Forex Trading Master Book and Offline Topic Editor Suite (Private Backup) | 🟢 Active |
+| [youtube-agentic-ai-studio](https://github.com/Satyenderparihar/youtube-agentic-ai-studio) | A 100% free AI pipeline that researches, scripts, narrates, and uploads faceless YouTube videos — one command | 🟢 Active |
