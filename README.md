@@ -255,7 +255,6 @@ The market is drawn to FVGs like a magnet. When the price retraces back into thi
 
 | Repository | Description & Highlights | Status |
 | :--- | :--- | :---: |
-| [Genius-Trading-Wallah](https://github.com/Satyenderparihar/Genius-Trading-Wallah) | 🏛️ **100% Free Indian Stock Market, Forex, F&O & SMC Masterclass** (880+ Lessons, Cheat Sheets & Pine Scripts) | Markdown, PineScript | 🟢 Active |
 | [deleted](https://github.com/Satyenderparihar/deleted) | Open-source repository & automation toolkit. | 🟢 Active |
 | [Satyanarayan-Studio-Automation](https://github.com/Satyenderparihar/Satyanarayan-Studio-Automation) | 🎬 Satyanarayan Studio Automation: Master Autonomous Video Production, Kinetic Typography, Google Flow AI Generation & 152 Pro Skills | 🟢 Active |
 | [antigravity-master-rules-skills](https://github.com/Satyenderparihar/antigravity-master-rules-skills) | 🛡️ Master Rules, System Prompts & Production Skills Vault for Antigravity Autonomous Agents. | 🟢 Active |
