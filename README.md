@@ -32,6 +32,16 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 
 ## 🗂️ Curated Repository Catalog (व्यवस्थित रिपोजिटरी डायरेक्टरी)
 
+
+### 🎯 AI Skills & 1-Click Agent Packs (स्किल्स एवं वीडियो ऑटोमेशन)
+
+| Repository | Description & Highlights | Core Stack | Status |
+| :--- | :--- | :---: | :---: |
+| [genius-trading-wallah-video-skills](https://github.com/Satyenderparihar/genius-trading-wallah-video-skills) | 🎬 **10 Video-Making Skills** (3D Shorts, 2D Documentary, Horror 2D, Evidence Board, Kids 2D, Money Reels, Shadow Puppet, Thumbnail Director) — 1-Click AntiGem Install! | \SKILL.md\, \Python\ | 🟢 Active |
+| [genius-trading-wallah-ai-skills](https://github.com/Satyenderparihar/genius-trading-wallah-ai-skills) | 🧠 **75 All-in-One AI Skills Mega Pack** (Video, Canva, Figma, Sora, ImageGen, Security, Coding, GCP/BigQuery) — 1-Click AntiGem Install! | \SKILL.md\, \CLI\ | 🟢 Active |
+| [32-claude-code-skills-and-repos](https://github.com/Satyenderparihar/32-claude-code-skills-and-repos) | ⚡ **32 Essential Claude Code & Antigravity Skills** (Context7, Superpowers, Claude-Mem, Playwright-MCP, Repomix, Firecrawl, UI-UX-Pro-Max) — 1-Click AntiGem Install! | \SKILL.md\, \MCP\ | 🟢 Active |
+
+
 > *नीचे सभी उपयोगी रिपोजिटरीज़ को उनकी विशेषज्ञता और डोमेन के आधार पर 7 मुख्य श्रेणियों में व्यवस्थित किया गया है (Auto-Synced via GitHub Actions):*
 
 ### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
