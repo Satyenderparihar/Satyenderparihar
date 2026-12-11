@@ -37,6 +37,9 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**video-making-skills**](https://github.com/Satyenderparihar/video-making-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**ai-skills**](https://github.com/Satyenderparihar/ai-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**video-editors-skills**](https://github.com/Satyenderparihar/video-editors-skills) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**Genius-Trading-Wallah**](https://github.com/Satyenderparihar/Genius-Trading-Wallah) | 🏛️ 100% Free Indian Stock Market, Forex, F&O & SMC Masterclass (880+ Lessons, Cheat Sheets & Pine Scripts). | Markdown, MkDocs, Pine Script v5 | ![Flagship](https://img.shields.io/badge/Flagship-00ff88?style=flat-square) |
 | [**Connect-Claude-to-Trading-view-**](https://github.com/Satyenderparihar/Connect-Claude-to-Trading-view-) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**500-AI-Agents-Projects**](https://github.com/Satyenderparihar/500-AI-Agents-Projects) | ⚡ The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more. | Multi-Stack | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
@@ -91,7 +94,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📝 5. Free Office Suites & Desktop Productivity (फ्री ऑफिस एवं प्रोडक्टिविटी टूल्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**video-editors-skills**](https://github.com/Satyenderparihar/video-editors-skills) | ⚡ Open-source project. | Python | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
 | [**wordcraft**](https://github.com/Satyenderparihar/wordcraft) | 📝 100% Free Pure Rust clean-room Microsoft Word alternative — Native .docx support, classic Ribbon UI, zero telemetry, lightning fast. | Rust, Native Win32, docx | ![MS Word Alt](https://img.shields.io/badge/MS%20Word%20Alt-00ff88?style=flat-square) |
 | [**software-replace-repos**](https://github.com/Satyenderparihar/software-replace-repos) | ⚡ ⚡ 7 Free Open-Source GitHub Repos that Replace Expensive Paid SaaS Tools (Notion, Loom, ElevenLabs, Semrush, Calendly, Higgsfield, Wispr Flow) | Shell | ![Productivity](https://img.shields.io/badge/Productivity-00ff88?style=flat-square) |
 
@@ -120,8 +122,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**video-making-skills**](https://github.com/Satyenderparihar/video-making-skills) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**ai-skills**](https://github.com/Satyenderparihar/ai-skills) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**Project-Ideas-and-Resources-**](https://github.com/Satyenderparihar/Project-Ideas-and-Resources-) | ⚡ Open-source project. | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
 ---
