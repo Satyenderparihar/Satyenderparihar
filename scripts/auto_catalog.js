@@ -16,7 +16,7 @@ const CATEGORIES = [
     id: 'trading',
     title: '📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)',
     default_badge: ['Trading', '00ff88'],
-    keywords: ['trading', 'market', 'forex', 'stock', 'smc', 'nifty', 'pine', 'crypto', 'finance', 'fvg', 'order-block']
+    keywords: ['trading', 'market', 'forex', 'stock', 'smc', 'nifty', 'pine', 'crypto', 'finance', 'fvg', 'order-block', 'video-editors-skills', 'ai-skills', 'video-making-skills']
   },
   {
     id: 'free_tokens',
