@@ -43,6 +43,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**image-making-skills**](https://github.com/Satyenderparihar/image-making-skills) | 🎨 🚀 Image Making Skills — Autonomous Poster, Thumbnail & AI Image Direction | AI / Markdown | ![Skills](https://img.shields.io/badge/Skills-00ff88?style=flat-square) |
 | **[canva-skills](https://github.com/Satyenderparihar/canva-skills)** | 🎨✨ Canva Skills — Automated Poster, Bulk Design, Brand Check & Social Resize | Canva / Markdown | ![Skills](https://img.shields.io/badge/Skills-Active-brightgreen) |
 | **[gravitas-security-skills](https://github.com/Satyenderparihar/gravitas-security-skills)** | 🛡️⚡ Gravitas & Security Skills — Coding, Testing, Verification & Security | Python / Security | ![Skills](https://img.shields.io/badge/Skills-Active-brightgreen) |
+| **[skill-plugin-creator](https://github.com/Satyenderparihar/skill-plugin-creator)** | 🧩⚡ Skill & Plugin Creator — Create, Install & Repair AI Skills and Plugins | AI / Markdown | ![Skills](https://img.shields.io/badge/Skills-Active-brightgreen) |
 
 ---
 
