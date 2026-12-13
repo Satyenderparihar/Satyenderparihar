@@ -42,6 +42,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 | [**video-editors-skills**](https://github.com/Satyenderparihar/video-editors-skills) | ⚡ 🎬✨ Video Editors Skills — Pro Editing & Motion Graphics Workflows | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**image-making-skills**](https://github.com/Satyenderparihar/image-making-skills) | 🎨 🚀 Image Making Skills — Autonomous Poster, Thumbnail & AI Image Direction | AI / Markdown | ![Skills](https://img.shields.io/badge/Skills-00ff88?style=flat-square) |
 | **[canva-skills](https://github.com/Satyenderparihar/canva-skills)** | 🎨✨ Canva Skills — Automated Poster, Bulk Design, Brand Check & Social Resize | Canva / Markdown | ![Skills](https://img.shields.io/badge/Skills-Active-brightgreen) |
+| **[gravitas-security-skills](https://github.com/Satyenderparihar/gravitas-security-skills)** | 🛡️⚡ Gravitas & Security Skills — Coding, Testing, Verification & Security | Python / Security | ![Skills](https://img.shields.io/badge/Skills-Active-brightgreen) |
 
 ---
 
