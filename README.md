@@ -37,7 +37,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**ai-skills**](https://github.com/Satyenderparihar/ai-skills) | ⚡ 🤖🧠 AI Skills — Master AI Agents, Prompts & Automation Tools | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**ai-skills**](https://github.com/Satyenderparihar/ai-skills) | ⚡ 🤖🧠 AI Skills — Master AI Agents, Prompts & Automation Tools | TypeScript | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**video-making-skills**](https://github.com/Satyenderparihar/video-making-skills) | ⚡ 🎥🚀 Video Making Skills — Autonomous Video Production & AI Direction | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 | [**video-editors-skills**](https://github.com/Satyenderparihar/video-editors-skills) | ⚡ 🎬✨ Video Editors Skills — Pro Editing & Motion Graphics Workflows | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 
@@ -46,12 +46,11 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**old-projects-archive-temp**](https://github.com/Satyenderparihar/old-projects-archive-temp) | ⚡ Open-source project. | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**claude-42000-skills**](https://github.com/Satyenderparihar/claude-42000-skills) | ⚡ Open-source project. | TypeScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**skill-plugin-creator-repair-installer**](https://github.com/Satyenderparihar/skill-plugin-creator-repair-installer) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**gravitas-security-skills**](https://github.com/Satyenderparihar/gravitas-security-skills) | ⚡ Open-source project. | Shell | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**image-making-skills**](https://github.com/Satyenderparihar/image-making-skills) | ⚡ 🎨 🚀 Image Making Skills — Autonomous Poster, Thumbnail & AI Image Direction | PowerShell | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**canva-skills**](https://github.com/Satyenderparihar/canva-skills) | ⚡ Open-source project. | Shell | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**poster-maker-skill**](https://github.com/Satyenderparihar/poster-maker-skill) | ⚡ Open-source project. | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
 ---
 
