@@ -46,6 +46,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**youtube-skills**](https://github.com/Satyenderparihar/youtube-skills) | ⚡ Open-source project. | Batchfile | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**claude-42000-skills**](https://github.com/Satyenderparihar/claude-42000-skills) | ⚡ Open-source project. | TypeScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**skill-plugin-creator-repair-installer**](https://github.com/Satyenderparihar/skill-plugin-creator-repair-installer) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**gravitas-security-skills**](https://github.com/Satyenderparihar/gravitas-security-skills) | ⚡ Open-source project. | Shell | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
