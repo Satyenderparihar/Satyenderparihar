@@ -41,6 +41,14 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 
 ---
 
+### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
+| Repository | Description & Highlights | Core Stack | Status |
+|---|---|---|:---:|
+| [**video-notes-assets**](https://github.com/Satyenderparihar/video-notes-assets) | ⚡ Optimized screenshot assets for video-link-to-notes-everything Markdown guides | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**video-link-to-notes-everything**](https://github.com/Satyenderparihar/video-link-to-notes-everything) | ⚡ Open-source project. | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+
+---
+
 
 <!-- AUTO-CATALOG:END -->
 
