@@ -41,6 +41,13 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 
 ---
 
+### ⚡ 4. Workflow Automation & Low-Code Pipelines (वर्कफ़्लो ऑटोमेशन)
+| Repository | Description & Highlights | Core Stack | Status |
+|---|---|---|:---:|
+| [**gtw-plugins**](https://github.com/Satyenderparihar/gtw-plugins) | ⚡ GTW Plugins — exact clone of 16 AntiGem plugins (official, community, and studio/automation plugins) | JavaScript | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
+
+---
+
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
