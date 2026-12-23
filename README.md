@@ -51,6 +51,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**hybrid-tech-video-editing-plugin**](https://github.com/Satyenderparihar/hybrid-tech-video-editing-plugin) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**all-repos**](https://github.com/Satyenderparihar/all-repos) | ⚡ Archive of old repos | HTML | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
 ---
