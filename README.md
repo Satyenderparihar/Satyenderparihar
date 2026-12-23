@@ -37,21 +37,20 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**genius-trading-wallah-plugins**](https://github.com/Satyenderparihar/genius-trading-wallah-plugins) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**genius-trading-wallah-plugins-bundles**](https://github.com/Satyenderparihar/genius-trading-wallah-plugins-bundles) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 
 ---
 
 ### ⚡ 4. Workflow Automation & Low-Code Pipelines (वर्कफ़्लो ऑटोमेशन)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**gtw-plugins**](https://github.com/Satyenderparihar/gtw-plugins) | ⚡ GTW Plugins — exact clone of 16 AntiGem plugins (official, community, and studio/automation plugins) | JavaScript | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
+| [**projects-manager**](https://github.com/Satyenderparihar/projects-manager) | ⚡ Public repository for managing projects, Telegram bots, notes, and automation scripts | HTML | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
 
 ---
 
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**video-notes-assets**](https://github.com/Satyenderparihar/video-notes-assets) | ⚡ Optimized screenshot assets for video-link-to-notes-everything Markdown guides | Multi-Stack | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**all-repos**](https://github.com/Satyenderparihar/all-repos) | ⚡ Archive of old repos | HTML | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
 ---
