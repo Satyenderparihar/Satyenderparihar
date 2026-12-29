@@ -1,0 +1,142 @@
+{
+  "manifest_version": 3,
+  "id": "all-plugin-genius-trading-wallah",
+  "name": "GTW · AI Productivity & Writing Utilities",
+  "version": "1.7.0",
+  "description": "3 general AI productivity & writing skills + 6 live MCP tools: Headroom token compression (preserving errors/paths/numbers), bilingual EN+HI email & application drafter, and brand voice-profile analyzer & storage.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "headroom",
+    "token-saver",
+    "email-drafter",
+    "ebook-cover",
+    "mini-app",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "permissions": [
+    "storage"
+  ],
+  "mcp_tools": [
+    {
+      "name": "gtw_all_status",
+      "description": "Show plugin status, 3 skills, and saved voice profiles count.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_all_compress_text",
+      "description": "Compress repetitive logs/text (strips ANSI, collapses repeated lines while preserving errors/paths/numbers, optional JSON compaction).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "compact_json": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_all_draft_bilingual_email",
+      "description": "Draft separate copy-friendly English and Hindi (Devanagari) email/application blocks with explicit placeholders.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "recipient": {
+            "type": "string"
+          },
+          "sender": {
+            "type": "string"
+          },
+          "tone": {
+            "type": "string"
+          },
+          "key_points": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "topic"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_all_analyze_voice",
+      "description": "Analyze writing samples for sentence cadence, Hindi/English script mix, punctuation style, and top keywords.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "samples": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "samples"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_all_save_voice_profile",
+      "description": "Save a reusable brand voice profile in chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "profile": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "name",
+          "profile"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_all_get_voice_profiles",
+      "description": "List all saved brand voice profiles from chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "manifest_version": 3,
+  "id": "pc-plugin-genius-trading-wallah",
+  "name": "GTW · PC Optimizer & Duplicate Finder",
+  "version": "1.5.0",
+  "description": "5 PC & cross-device maintenance skills + 5 live MCP tools: 3-stage SHA-256 duplicate planner (quarantine-safe), protected system path guard, dry-run Windows/macOS/Linux cleanup & updater command builder, and storage stats calculator.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "windows",
+    "pc-optimizer",
+    "disk-cleaner",
+    "ram-booster",
+    "duplicate-finder",
+    "sha256",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "mcp_tools": [
+    {
+      "name": "gtw_pc_status",
+      "description": "Show plugin status, all 5 PC skills, and dry-run safety mode.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_pc_check_safe_path",
+      "description": "Verify whether a file/folder path is safe to scan or blocked (System32, /bin, /etc, .git, root drives, traversal).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_pc_plan_duplicates",
+      "description": "Run the 3-stage duplicate pipeline (size -> partial hash -> full SHA-256) and return reversible quarantine plan + reclaimable bytes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "size": {
+                  "type": "number"
+                },
+                "partial_hash": {
+                  "type": "string"
+                },
+                "full_hash": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "size"
+              ]
+            }
+          }
+        },
+        "required": [
+          "files"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_pc_build_cleanup_cmd",
+      "description": "Return read-only dry-run disk preview and package updater commands for Windows, macOS, or Linux.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "os": {
+            "type": "string",
+            "enum": [
+              "windows",
+              "macos",
+              "linux"
+            ]
+          },
+          "target_path": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_pc_calc_storage_stats",
+      "description": "Calculate total reclaimable bytes and percentage breakdown across cleanup categories.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "bytes": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "name",
+                "bytes"
+              ]
+            }
+          }
+        },
+        "required": [
+          "categories"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

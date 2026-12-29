@@ -1,0 +1,13 @@
+{
+  "skill": "prompt-to-mini-app-builder",
+  "domain": "design",
+  "positive_triggers": [
+    "Run prompt to mini app builder on my current project",
+    "Use prompt-to-mini-app-builder to automate this design task",
+    "Help me with prompt to mini app builder"
+  ],
+  "negative_triggers": [
+    "What is the weather today?",
+    "Write a random poem about the ocean"
+  ]
+}

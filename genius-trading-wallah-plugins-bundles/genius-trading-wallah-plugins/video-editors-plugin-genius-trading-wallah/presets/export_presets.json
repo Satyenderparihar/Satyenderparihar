@@ -1,0 +1,13 @@
+{
+  "compress": {
+    "whatsapp": { "width": 720, "crf": 27, "audio_kbps": 96, "max_mb": 16, "pix_fmt": "yuv420p" },
+    "telegram": { "width": 1080, "crf": 25, "audio_kbps": 128, "max_mb": 50, "pix_fmt": "yuv420p" },
+    "reels": { "width": 1080, "crf": 20, "audio_kbps": 192, "max_mb": null, "pix_fmt": "yuv420p" },
+    "youtube": { "width": 1920, "crf": 19, "audio_kbps": 192, "max_mb": null, "pix_fmt": "yuv420p" }
+  },
+  "editing": {
+    "tutorial": { "noise_db": -35, "min_silence_s": 0.45, "pad_ms": 220, "bgm_vol": 0.14, "lufs": -14 },
+    "documentary": { "noise_db": -38, "min_silence_s": 0.90, "pad_ms": 400, "bgm_vol": 0.18, "lufs": -14 },
+    "shorts": { "noise_db": -33, "min_silence_s": 0.30, "pad_ms": 140, "bgm_vol": 0.15, "lufs": -14 }
+  }
+}

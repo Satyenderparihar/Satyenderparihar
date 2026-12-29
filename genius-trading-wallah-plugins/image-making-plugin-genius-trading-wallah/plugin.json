@@ -1,0 +1,23 @@
+{
+  "id": "image-making-plugin-genius-trading-wallah",
+  "name": "image-making-plugin-genius-trading-wallah",
+  "displayName": "GTW · Image, Poster, Cover & Thumbnail Studio",
+  "version": "1.6.0",
+  "description": "5 AI image & visual design skills + 5 live MCP tools: canvas specs, WCAG contrast ratio checker, structured poster/thumbnail/cover prompt builder, mobile thumbnail copy & Devanagari linter, and img-to-script workflows.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/image-making-plugin-genius-trading-wallah",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/image-making",
+    "skills/img-to-script",
+    "skills/pdf-ebook-cover-generator",
+    "skills/poster-maker",
+    "skills/thumbnail-director"
+  ],
+  "suggestedPrompts": [
+    "/image-making — Show all image making skills and pick one to start",
+    "Create a high-converting poster or YouTube thumbnail using poster-maker",
+    "Analyze an image and convert it into a detailed script/prompt using img-to-script"
+  ]
+}

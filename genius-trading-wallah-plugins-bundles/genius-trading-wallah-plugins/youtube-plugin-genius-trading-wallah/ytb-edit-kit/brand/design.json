@@ -1,0 +1,19 @@
+{
+  "background": "#0F172A",
+  "text": "#F8FAFC",
+  "accent": "#38BDF8",
+  "accent_2": "#F59E0B",
+  "font_title": "Inter Black",
+  "font_body": "Inter Bold",
+  "font_mono": "JetBrains Mono",
+  "caption_size": 56,
+  "caption_position": "bottom",
+  "sfx": [
+    "click",
+    "whoosh",
+    "pop",
+    "ding"
+  ],
+  "music": false,
+  "max_hold": 3.5
+}

@@ -1,0 +1,135 @@
+{
+  "manifest_version": 3,
+  "id": "canva-plugin-genius-trading-wallah",
+  "name": "GTW · Canva Design & Brand Studio",
+  "version": "1.4.0",
+  "description": "10 Canva skills + 6 live MCP tools: brand kit storage & RGB compliance checker, multi-platform social resize specs, CSV bulk-create validator, CLI workflows, design editing, and feedback implementation.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "canva",
+    "brand-check",
+    "bulk-create",
+    "resize",
+    "social-media",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "permissions": [
+    "storage"
+  ],
+  "mcp_tools": [
+    {
+      "name": "gtw_canva_status",
+      "description": "Show plugin status, all 10 Canva skills, and saved brand kits count.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_canva_save_brand_kit",
+      "description": "Save a reusable brand kit (hex colors & fonts) in chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "colors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "fonts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_canva_get_brand_kits",
+      "description": "Retrieve all saved brand kits from chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_canva_check_brand",
+      "description": "Check design hex colors (RGB distance) and fonts against a saved or inline brand kit.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "brand_kit_name": {
+            "type": "string"
+          },
+          "brand_kit": {
+            "type": "object"
+          },
+          "design_colors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "design_fonts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_canva_get_resize_specs",
+      "description": "Get exact dimensions, aspect ratios, and safe margins for Instagram, YouTube, LinkedIn, Facebook, Pinterest, and X formats.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "platform": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_canva_validate_bulk_csv",
+      "description": "Validate CSV headers, column counts, empty cells, and long overflow text for Canva bulk create.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "csv": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "csv"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

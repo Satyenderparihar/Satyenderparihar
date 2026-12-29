@@ -35,10 +35,10 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 > *नीचे सभी उपयोगी रिपोजिटरीज़ को उनकी विशेषज्ञता और डोमेन के आधार पर 7 मुख्य श्रेणियों में व्यवस्थित किया गया है (Auto-Synced via GitHub Actions):*
 
 ### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
-| Repository | Description & Highlights | Core Stack | Status |
+| Repository / Folder | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**genius-trading-wallah-plugins**](https://github.com/Satyenderparihar/genius-trading-wallah-plugins) | ⚡ Lightweight Genius Trading Wallah AntiGem & Antigravity plugin repository (10 plugins, 87 skills, 55 live MCP tools — ~28 MB) | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
-| [**genius-trading-wallah-plugins-bundles**](https://github.com/Satyenderparihar/genius-trading-wallah-plugins-bundles) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**genius-trading-wallah-plugins**](./genius-trading-wallah-plugins/) | ⚡ Lightweight Genius Trading Wallah AntiGem & Antigravity plugin repository (10 plugins, 87 skills, 55 live MCP tools) — [README](./genius-trading-wallah-plugins/README.md) | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**genius-trading-wallah-plugins-bundles**](./genius-trading-wallah-plugins-bundles/) | ⚡ Complete Genius Trading Wallah Plugin Bundles (`antigem_plugins` & `genius-trading-wallah-plugins`) — [README](./genius-trading-wallah-plugins-bundles/README.md) | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 
 ---
 

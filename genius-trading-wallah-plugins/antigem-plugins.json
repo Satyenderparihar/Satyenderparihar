@@ -1,0 +1,149 @@
+{
+  "name": "Genius Trading Wallah Plugins",
+  "plugins": [
+    {
+      "path": "all-plugin-genius-trading-wallah",
+      "id": "all-plugin-genius-trading-wallah",
+      "name": "GTW · AI Productivity & Writing Utilities",
+      "version": "1.7.0",
+      "description": "3 general AI productivity & writing skills + 6 live MCP tools: Headroom token compression (preserving errors/paths/numbers), bilingual EN+HI email & application drafter, and brand voice-profile analyzer & storage.",
+      "icon": "icon.svg",
+      "category": "productivity",
+      "tags": [
+        "all-in-one",
+        "utilities",
+        "prompts",
+        "email",
+        "ebook"
+      ]
+    },
+    {
+      "path": "android-plugin-genius-trading-wallah",
+      "id": "android-plugin-genius-trading-wallah",
+      "name": "GTW · Android Mini-Apps & Storage Toolkit",
+      "version": "1.5.0",
+      "description": "3 Android & mobile utility skills + 5 live MCP tools: single-file offline-first HTML5/CSS/JS mini web app scaffolder & QA validator, collision-safe Downloads folder auto-classifier, and read-only disk space report formatter.",
+      "icon": "icon.svg",
+      "category": "mobile",
+      "tags": [
+        "android",
+        "storage",
+        "disk-space",
+        "downloads",
+        "cleanup"
+      ]
+    },
+    {
+      "path": "pc-plugin-genius-trading-wallah",
+      "id": "pc-plugin-genius-trading-wallah",
+      "name": "GTW · PC Optimizer & Duplicate Finder",
+      "version": "1.5.0",
+      "description": "5 PC & cross-device maintenance skills + 5 live MCP tools: 3-stage SHA-256 duplicate planner (quarantine-safe), protected system path guard, dry-run Windows/macOS/Linux cleanup & updater command builder, and storage stats calculator.",
+      "icon": "icon.svg",
+      "category": "desktop",
+      "tags": [
+        "windows",
+        "pc",
+        "optimizer",
+        "duplicate-finder",
+        "cleanup"
+      ]
+    },
+    {
+      "path": "canva-plugin-genius-trading-wallah",
+      "id": "canva-plugin-genius-trading-wallah",
+      "name": "GTW · Canva Design & Brand Studio",
+      "version": "1.4.0",
+      "description": "10 Canva skills + 6 live MCP tools: brand kit storage & RGB compliance checker, multi-platform social resize specs, CSV bulk-create validator, CLI workflows, design editing, and feedback implementation.",
+      "icon": "icon.svg",
+      "category": "design",
+      "tags": [
+        "canva",
+        "design",
+        "brand-kit",
+        "bulk-create",
+        "social"
+      ]
+    },
+    {
+      "path": "youtube-plugin-genius-trading-wallah",
+      "id": "youtube-plugin-genius-trading-wallah",
+      "name": "GTW · YouTube Growth, Short-Form & Video-to-Notes",
+      "version": "1.9.0",
+      "description": "25 YouTube & short-form creator skills + 7 live MCP tools: universal video-to-notes guide, SEO optimizer, viral hooks & scripts, competitor outlier analyzer, A/B title/thumbnail linter, YouTube chapter validator, retention/edit CLI tools, yt-dlp research, and Reels/Shorts engines.",
+      "icon": "icon.svg",
+      "category": "social",
+      "tags": [
+        "youtube",
+        "seo",
+        "shorts",
+        "reels",
+        "video-notes"
+      ]
+    },
+    {
+      "path": "video-editors-plugin-genius-trading-wallah",
+      "id": "video-editors-plugin-genius-trading-wallah",
+      "name": "GTW · Video Editors & Post-Production",
+      "version": "1.8.0",
+      "description": "9 autonomous video & audio editing skills + 6 live MCP tools + 28 bundled SFX + 8 mood BGM beds: end-to-end raw editor, AI Shorts clipper, drift-free jump-cuts, Devanagari-safe captions, -14 LUFS loudness & ducking, voiceover master, compressor, universal downloader, and watermark cleaner.",
+      "icon": "icon.svg",
+      "category": "video",
+      "tags": [
+        "video-editing",
+        "ffmpeg",
+        "shorts",
+        "captions",
+        "audio"
+      ]
+    },
+    {
+      "path": "video-making-plugin-genius-trading-wallah",
+      "id": "video-making-plugin-genius-trading-wallah",
+      "name": "GTW · Video Making & Animation Studio",
+      "version": "1.11.0",
+      "description": "16 video making & animation skills + 8 live MCP tools + 32 fonts + 28 SFX + 8 BGM + AntiGem's real loop & QA engines (`antigravity_loop.py`, `antigravity-bulk-loop.py`, `critique.py`, `qa_validator.py`).",
+      "icon": "icon.svg",
+      "category": "video",
+      "tags": [
+        "video-making",
+        "2d-animation",
+        "3d-shorts",
+        "documentary",
+        "reels"
+      ]
+    },
+    {
+      "path": "image-making-plugin-genius-trading-wallah",
+      "id": "image-making-plugin-genius-trading-wallah",
+      "name": "GTW · Image, Poster, Cover & Thumbnail Studio",
+      "version": "1.6.0",
+      "description": "5 AI image & visual design skills + 5 live MCP tools: canvas specs, WCAG contrast ratio checker, structured poster/thumbnail/cover prompt builder, mobile thumbnail copy & Devanagari linter, and img-to-script workflows.",
+      "icon": "icon.svg",
+      "category": "media",
+      "tags": [
+        "images",
+        "poster",
+        "thumbnail",
+        "ai-art",
+        "prompts"
+      ]
+    },
+    {
+      "path": "skill-creator-repair-installer-plugin",
+      "id": "skill-creator-repair-installer-plugin",
+      "name": "GTW · Skill & Plugin Creator Toolkit",
+      "version": "1.3.0",
+      "description": "11 developer toolkit skills + 6 live MCP tools: create, validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
+      "icon": "icon.svg",
+      "category": "devtools",
+      "tags": [
+        "skills",
+        "plugins",
+        "installer",
+        "repair",
+        "mcp"
+      ]
+    }
+  ]
+}

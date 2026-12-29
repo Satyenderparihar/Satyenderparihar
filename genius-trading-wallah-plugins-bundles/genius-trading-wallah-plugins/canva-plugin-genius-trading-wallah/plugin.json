@@ -1,0 +1,28 @@
+{
+  "id": "canva-plugin-genius-trading-wallah",
+  "name": "canva-plugin-genius-trading-wallah",
+  "displayName": "GTW · Canva Design & Brand Studio",
+  "version": "1.4.0",
+  "description": "10 Canva skills + 6 live MCP tools: brand kit storage & RGB compliance checker, multi-platform social resize specs, CSV bulk-create validator, CLI workflows, design editing, and feedback implementation.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/canva-skills",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/canva",
+    "skills/canva-brand-check",
+    "skills/canva-bulk-create",
+    "skills/canva-bulk-quote-maker",
+    "skills/canva-cli",
+    "skills/canva-design-feedback",
+    "skills/canva-edit-design",
+    "skills/canva-implement-feedback",
+    "skills/canva-plugin",
+    "skills/canva-resize-for-social-media"
+  ],
+  "suggestedPrompts": [
+    "Check my Canva design against our brand kit using canva-brand-check",
+    "Bulk create Canva designs from this CSV using canva-bulk-create",
+    "Resize my Canva design for Instagram, YouTube, and LinkedIn using canva-resize-for-social-media"
+  ]
+}

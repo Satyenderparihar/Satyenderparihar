@@ -1,0 +1,14 @@
+{
+  "max_mobile_chars": 55,
+  "max_youtube_chars": 100,
+  "max_thumbnail_words": 4,
+  "patterns": [
+    "{NUMBER} {TOPIC} Mistakes You Must Stop Making in {YEAR}",
+    "How {ENTITY} Really {RESULT} (Hidden Truth)",
+    "{TOPIC_A} vs {TOPIC_B}: Honest Test Results",
+    "Why {BIG_THING} Actually Collapsed",
+    "I Tried {EXPERIMENT} for {DAYS} Days — Here's What Happened",
+    "{TOPIC} Explained in {MINUTES} Minutes (Zero Fluff)"
+  ],
+  "power_words": ["secret", "truth", "hidden", "never", "stop", "mistake", "exposed", "proven", "free", "real", "rahasya", "sach", "galti", "asli"]
+}

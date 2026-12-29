@@ -1,0 +1,8 @@
+{
+  "description": "Skill guides for connecting AntiGem to Obsidian vaults (read/search/link notes, two-way Notes sync, chat/artifact/memory export, and obsidian:// deep links).",
+  "icon": "icon.svg",
+  "id": "obsidian-connector",
+  "manifest_version": 3,
+  "name": "Obsidian Connector",
+  "version": "1.0.1"
+}

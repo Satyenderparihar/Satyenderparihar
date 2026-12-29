@@ -1,0 +1,8 @@
+{
+  "youtube_thumbnail": { "width": 1280, "height": 720, "aspect": "16:9", "max_words": 4, "max_mb": 2, "safe_note": "Avoid bottom-right timestamp badge." },
+  "shorts_cover": { "width": 1080, "height": 1920, "aspect": "9:16", "max_words": 4, "max_mb": 2, "safe_note": "Keep subject & headline inside center 4:5 band." },
+  "ebook_cover": { "width": 1600, "height": 2560, "aspect": "1:1.6", "max_words": 8, "max_mb": 10, "safe_note": "Title in upper third with clean outer bleed." },
+  "poster_a4": { "width": 2480, "height": 3508, "aspect": "1:1.41", "max_words": 12, "max_mb": 15, "safe_note": "300 DPI print-ready; 8% bleed margin." },
+  "instagram_square": { "width": 1080, "height": 1080, "aspect": "1:1", "max_words": 6, "max_mb": 5, "safe_note": "64px inner margin." },
+  "instagram_portrait": { "width": 1080, "height": 1350, "aspect": "4:5", "max_words": 6, "max_mb": 5, "safe_note": "72px inner margin." }
+}

@@ -1,0 +1,118 @@
+{
+  "manifest_version": 3,
+  "id": "image-making-plugin-genius-trading-wallah",
+  "name": "GTW · Image, Poster, Cover & Thumbnail Studio",
+  "version": "1.6.0",
+  "description": "5 AI image & visual design skills + 5 live MCP tools: canvas specs, WCAG contrast ratio checker, structured poster/thumbnail/cover prompt builder, mobile thumbnail copy & Devanagari linter, and img-to-script workflows.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "image-making",
+    "poster-maker",
+    "img-to-script",
+    "thumbnail",
+    "ai-art",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "mcp_tools": [
+    {
+      "name": "gtw_img_status",
+      "description": "Show plugin status, all 5 visual design skills, and supported formats.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_img_get_canvas_specs",
+      "description": "Return exact dimensions, aspect ratio, max headline words, max MB, and safe-zone guidance per format.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "format": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_img_check_contrast",
+      "description": "Compute exact WCAG relative-luminance contrast ratio between two hex colors with AA/AAA & thumbnail verdicts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "foreground": {
+            "type": "string"
+          },
+          "background": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "foreground",
+          "background"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_img_build_poster_prompt",
+      "description": "Build a structured AI image prompt for posters, YouTube thumbnails, Shorts covers, or ebook covers with safe-zone & negative constraints.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          },
+          "style": {
+            "type": "string"
+          },
+          "palette": {
+            "type": "string"
+          },
+          "mood": {
+            "type": "string"
+          },
+          "headline_text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "subject"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_img_lint_thumbnail_copy",
+      "description": "Check thumbnail headline word count (2-4 ideal), length, and Devanagari shaping reminders.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

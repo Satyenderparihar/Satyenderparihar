@@ -1,0 +1,21 @@
+{
+  "id": "android-plugin-genius-trading-wallah",
+  "name": "android-plugin-genius-trading-wallah",
+  "displayName": "GTW · Android Mini-Apps & Storage Toolkit",
+  "version": "1.5.0",
+  "description": "3 Android & mobile utility skills + 5 live MCP tools: single-file offline-first HTML5/CSS/JS mini web app scaffolder & QA validator, collision-safe Downloads folder auto-classifier, and read-only disk space report formatter.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/android-plugin-genius-trading-wallah",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/disk-space-analyzer",
+    "skills/download-folder-auto-sorter",
+    "skills/prompt-to-mini-app-builder"
+  ],
+  "suggestedPrompts": [
+    "/mini-web-tool-generator Build a compound interest calculator",
+    "Create a mobile-friendly unit converter web tool",
+    "Make a single-file offline expense tracker HTML app"
+  ]
+}

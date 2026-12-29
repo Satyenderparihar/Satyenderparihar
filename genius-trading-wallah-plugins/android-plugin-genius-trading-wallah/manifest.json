@@ -1,0 +1,120 @@
+{
+  "manifest_version": 3,
+  "id": "android-plugin-genius-trading-wallah",
+  "name": "GTW · Android Mini-Apps & Storage Toolkit",
+  "version": "1.5.0",
+  "description": "3 Android & mobile utility skills + 5 live MCP tools: single-file offline-first HTML5/CSS/JS mini web app scaffolder & QA validator, collision-safe Downloads folder auto-classifier, and read-only disk space report formatter.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "android",
+    "disk-space",
+    "file-sorter",
+    "downloads",
+    "storage-analyzer",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "mcp_tools": [
+    {
+      "name": "gtw_and_status",
+      "description": "Show plugin status and all 3 Android/mobile utility skills.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_and_scaffold_mini_app",
+      "description": "Generate a ready-to-save single-file offline-first responsive HTML5/CSS/JS mini web app (zero CDN, dark/light theme, try/catch localStorage).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_and_validate_mini_app",
+      "description": "Audit HTML code against offline-first, viewport, popup, XSS, and localStorage QA gates.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "html": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "html"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_and_classify_downloads",
+      "description": "Classify filenames into emoji category folders with collision-safe non-destructive rename plans.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "files"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_and_format_disk_report",
+      "description": "Sort {path, bytes} disk scan results largest-first with human-readable sizes and % shares.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "bytes": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "path",
+                "bytes"
+              ]
+            }
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

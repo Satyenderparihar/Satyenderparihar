@@ -1,0 +1,143 @@
+{
+  "manifest_version": 3,
+  "id": "skill-creator-repair-installer-plugin",
+  "name": "GTW · Skill & Plugin Creator Toolkit",
+  "version": "1.3.0",
+  "description": "11 developer toolkit skills + 6 live MCP tools: create, validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "skill-creator",
+    "plugin-creator",
+    "skill-repair",
+    "mcp-converter",
+    "installer",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "mcp_tools": [
+    {
+      "name": "gtw_dev_status",
+      "description": "Show plugin status, all 11 skills, and official AntiGem v3 bridge size/file limits.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_dev_validate_manifest",
+      "description": "Validate an AntiGem v3 manifest.json object or JSON string against official schema and mcp_tools rules.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "manifest": {}
+        },
+        "required": [
+          "manifest"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_dev_validate_frontmatter",
+      "description": "Validate skills/*.md YAML frontmatter for BOM, delimiters, name, description, duplicates, stubs, and double-escaped quotes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "content"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_dev_scaffold_manifest",
+      "description": "Generate valid AntiGem v3 manifest.json, antigem-plugins.json entry, and starter skill markdown.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "author": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_dev_convert_skill_to_tool",
+      "description": "Convert a skill operation description and parameter list into an mcp_tools JSON schema entry and worker.js case template.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "params": {
+            "type": "array"
+          }
+        },
+        "required": [
+          "name",
+          "description"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_dev_bump_semver",
+      "description": "Calculate next patch/minor/major semver version and return the AntiGem release checklist.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "bump": {
+            "type": "string",
+            "enum": [
+              "patch",
+              "minor",
+              "major"
+            ]
+          }
+        },
+        "required": [
+          "version"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

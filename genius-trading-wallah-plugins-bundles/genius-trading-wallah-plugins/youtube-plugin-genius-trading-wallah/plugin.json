@@ -1,0 +1,43 @@
+{
+  "id": "youtube-plugin-genius-trading-wallah",
+  "name": "youtube-plugin-genius-trading-wallah",
+  "displayName": "GTW · YouTube Growth, Short-Form & Video-to-Notes",
+  "version": "1.9.0",
+  "description": "25 YouTube & short-form creator skills + 7 live MCP tools: universal video-to-notes guide, SEO optimizer, viral hooks & scripts, competitor outlier analyzer, A/B title/thumbnail linter, YouTube chapter validator, retention/edit CLI tools, yt-dlp research, and Reels/Shorts engines.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/youtube-skills",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/claude-youtube",
+    "skills/last30days-trend-scanner",
+    "skills/video-link-to-notes-everything",
+    "skills/viral-captions-and-ctas",
+    "skills/viral-hooks",
+    "skills/viral-idea-validator",
+    "skills/viral-instagram-reels",
+    "skills/viral-short-form",
+    "skills/viral-short-form-ideas",
+    "skills/youtube-ab-title-thumbnail-tester",
+    "skills/youtube-chapters-timestamps",
+    "skills/youtube-comment-sentiment-bot",
+    "skills/youtube-community-poll-engine",
+    "skills/youtube-competitor-spy",
+    "skills/youtube-reel-script-to-shorts",
+    "skills/youtube-seo-optimizer",
+    "skills/youtube-transcript-extractor",
+    "skills/youtube-viral-topic-title-seo-growth-engine",
+    "skills/yt-chapters",
+    "skills/yt-dlp-research-toolkit",
+    "skills/yt-edit",
+    "skills/yt-package",
+    "skills/yt-retention",
+    "skills/yt-script",
+    "skills/yt-viral"
+  ],
+  "suggestedPrompts": [
+    "Convert this YouTube video into a complete Markdown guide with transcript and screenshots",
+    "Turn this Instagram Reel or local video file into step-by-step Markdown notes",
+    "Extract all prompts, commands, and links from this YouTube tutorial"
+  ]
+}

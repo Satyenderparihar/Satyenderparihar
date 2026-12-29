@@ -1,0 +1,18 @@
+{
+  "id": "pc-plugin-genius-trading-wallah",
+  "name": "pc-plugin-genius-trading-wallah",
+  "displayName": "GTW · PC Optimizer & Duplicate Finder",
+  "version": "1.5.0",
+  "description": "5 PC & cross-device maintenance skills + 5 live MCP tools: 3-stage SHA-256 duplicate planner (quarantine-safe), protected system path guard, dry-run Windows/macOS/Linux cleanup & updater command builder, and storage stats calculator.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/duplicate-file-finder-any-device",
+    "skills/pc-disk-cleaner",
+    "skills/pc-optimizer-master",
+    "skills/pc-ram-booster",
+    "skills/pc-system-updater"
+  ]
+}

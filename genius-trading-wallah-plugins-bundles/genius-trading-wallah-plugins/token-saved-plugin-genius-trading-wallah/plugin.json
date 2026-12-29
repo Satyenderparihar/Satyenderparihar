@@ -1,0 +1,30 @@
+{
+  "id": "token-saved-plugin-genius-trading-wallah",
+  "name": "token-saved-plugin-genius-trading-wallah",
+  "displayName": "GTW \u00b7 Token Saver, GSD Workflow & Security Reliability",
+  "version": "1.2.0",
+  "description": "12 AI coding optimization, reliability & security skills in separate folders: Headroom local token compression (headroom/), Get Shit Done spec-driven workflow (get-shit-done/), and 10 Gravitas & Security skills (gravitas-security-skills/).",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins-bundles",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins-bundles",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/headroom-token-saver",
+    "skills/get-shit-done-workflow",
+    "skills/accidental-data-loss-prevention",
+    "skills/gravitas",
+    "skills/gravitas-highstakes",
+    "skills/gravitas-python",
+    "skills/gravitas-typescript",
+    "skills/managing-python-dependencies",
+    "skills/reverse-engineer-anything",
+    "skills/review-agent",
+    "skills/security-best-practices",
+    "skills/security-threat-model"
+  ],
+  "suggestedPrompts": [
+    "Set up Headroom local compression proxy to save LLM tokens",
+    "Run a spec-driven multi-phase coding workflow using Get Shit Done (GSD)",
+    "Review my code with gravitas and security-best-practices before committing"
+  ]
+}

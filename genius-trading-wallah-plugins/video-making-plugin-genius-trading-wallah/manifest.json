@@ -1,0 +1,224 @@
+{
+  "manifest_version": 3,
+  "id": "video-making-plugin-genius-trading-wallah",
+  "name": "GTW · Video Making & Animation Studio",
+  "version": "1.11.0",
+  "description": "16 video making & animation skills + 8 live MCP tools + 32 fonts + 28 SFX + 8 BGM + AntiGem's real loop & QA engines (`antigravity_loop.py`, `antigravity-bulk-loop.py`, `critique.py`, `qa_validator.py`).",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "video-making",
+    "animation",
+    "documentary",
+    "3d-shorts",
+    "hindi",
+    "fonts",
+    "reels",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "permissions": [
+    "storage"
+  ],
+  "mcp_tools": [
+    {
+      "name": "gtw_vm_status",
+      "description": "Show plugin status: 16 skills, 32 bundled fonts, 28 SFX, 8 BGM beds, loudness target, and saved presets count.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_vm_list_fonts",
+      "description": "List all 32 bundled static/variable fonts filtered by language (all, hindi, english, nepali).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "all",
+              "hindi",
+              "english",
+              "nepali"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_vm_list_audio",
+      "description": "List all 28 bundled SFX and 8 mood BGM beds filtered by type (all, sfx, bgm) or category/mood keyword.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "sfx",
+              "bgm"
+            ]
+          },
+          "category": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_vm_plan_video",
+      "description": "Generate a complete video production plan (beats, recommended voice, static font, mood BGM, beat-locked SFX cues, audio target, and QA steps).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string"
+          },
+          "style": {
+            "type": "string"
+          },
+          "aspect": {
+            "type": "string",
+            "enum": [
+              "9:16",
+              "16:9",
+              "1:1"
+            ]
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "hindi",
+              "hinglish",
+              "english",
+              "nepali"
+            ]
+          },
+          "duration_sec": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "topic"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_vm_build_audio_cmd",
+      "description": "Build runnable FFmpeg commands for silence removal, voice cleanup, optional sidechain-ducked BGM, -14 LUFS / -1.0 dBTP mastering, and ebur128 verification.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "vo_path": {
+            "type": "string"
+          },
+          "bgm_path": {
+            "type": "string"
+          },
+          "out_path": {
+            "type": "string"
+          },
+          "bgm_volume": {
+            "type": "number"
+          },
+          "tighten_silence": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_vm_build_ass_captions",
+      "description": "Generate a Devanagari-safe .ass subtitle file with mobile safe margins (MarginV=420 on 9:16) from timestamped segments.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "segments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "text"
+              ]
+            }
+          },
+          "aspect": {
+            "type": "string",
+            "enum": [
+              "9:16",
+              "16:9"
+            ]
+          },
+          "font": {
+            "type": "string"
+          },
+          "font_size": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "segments"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_vm_save_preset",
+      "description": "Save a reusable creator preset (voice, font, aspect, BGM, LUFS) in chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "preset": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "name",
+          "preset"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_vm_get_presets",
+      "description": "Retrieve all saved creator presets from chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ]
+}

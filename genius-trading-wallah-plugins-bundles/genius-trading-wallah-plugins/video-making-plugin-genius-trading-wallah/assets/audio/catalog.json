@@ -1,0 +1,222 @@
+{
+  "sfx": [
+    {
+      "category": "camera",
+      "name": "camera_flash",
+      "path": "assets/audio/sfx/camera/camera_flash.mp3",
+      "bytes": 10412
+    },
+    {
+      "category": "camera",
+      "name": "camera_shutter",
+      "path": "assets/audio/sfx/camera/camera_shutter.mp3",
+      "bytes": 21585
+    },
+    {
+      "category": "click",
+      "name": "transition_click",
+      "path": "assets/audio/sfx/click/transition_click.mp3",
+      "bytes": 6572
+    },
+    {
+      "category": "impact",
+      "name": "boom_impact",
+      "path": "assets/audio/sfx/impact/boom_impact.mp3",
+      "bytes": 25772
+    },
+    {
+      "category": "impact",
+      "name": "dramatic_hit_1",
+      "path": "assets/audio/sfx/impact/dramatic_hit_1.mp3",
+      "bytes": 35394
+    },
+    {
+      "category": "impact",
+      "name": "dramatic_hit_2",
+      "path": "assets/audio/sfx/impact/dramatic_hit_2.mp3",
+      "bytes": 39234
+    },
+    {
+      "category": "impact",
+      "name": "punch_hit",
+      "path": "assets/audio/sfx/impact/punch_hit.mp3",
+      "bytes": 6188
+    },
+    {
+      "category": "impact",
+      "name": "snap_hit",
+      "path": "assets/audio/sfx/impact/snap_hit.mp3",
+      "bytes": 3884
+    },
+    {
+      "category": "pop",
+      "name": "icon_pop_up_ui_sfx_05",
+      "path": "assets/audio/sfx/pop/icon_pop_up_ui_sfx_05.mp3",
+      "bytes": 6665
+    },
+    {
+      "category": "pop",
+      "name": "pop_up",
+      "path": "assets/audio/sfx/pop/pop_up.mp3",
+      "bytes": 6993
+    },
+    {
+      "category": "pop",
+      "name": "soft_pop",
+      "path": "assets/audio/sfx/pop/soft_pop.mp3",
+      "bytes": 2470
+    },
+    {
+      "category": "riser",
+      "name": "bass_riser",
+      "path": "assets/audio/sfx/riser/bass_riser.mp3",
+      "bytes": 64962
+    },
+    {
+      "category": "riser",
+      "name": "emotional_swell",
+      "path": "assets/audio/sfx/riser/emotional_swell.mp3",
+      "bytes": 61868
+    },
+    {
+      "category": "riser",
+      "name": "glitch_riser",
+      "path": "assets/audio/sfx/riser/glitch_riser.mp3",
+      "bytes": 15882
+    },
+    {
+      "category": "riser",
+      "name": "riser_deep",
+      "path": "assets/audio/sfx/riser/riser_deep.mp3",
+      "bytes": 52268
+    },
+    {
+      "category": "riser",
+      "name": "smooth_riser",
+      "path": "assets/audio/sfx/riser/smooth_riser.mp3",
+      "bytes": 38060
+    },
+    {
+      "category": "riser",
+      "name": "suspense_riser",
+      "path": "assets/audio/sfx/riser/suspense_riser.mp3",
+      "bytes": 33836
+    },
+    {
+      "category": "ui",
+      "name": "alert_ping",
+      "path": "assets/audio/sfx/ui/alert_ping.mp3",
+      "bytes": 9169
+    },
+    {
+      "category": "ui",
+      "name": "chime_reveal",
+      "path": "assets/audio/sfx/ui/chime_reveal.mp3",
+      "bytes": 9950
+    },
+    {
+      "category": "ui",
+      "name": "clock_tick",
+      "path": "assets/audio/sfx/ui/clock_tick.mp3",
+      "bytes": 25004
+    },
+    {
+      "category": "ui",
+      "name": "slide_in_ui_sfx_02",
+      "path": "assets/audio/sfx/ui/slide_in_ui_sfx_02.mp3",
+      "bytes": 16265
+    },
+    {
+      "category": "ui",
+      "name": "typing_ui",
+      "path": "assets/audio/sfx/ui/typing_ui.mp3",
+      "bytes": 23945
+    },
+    {
+      "category": "whoosh",
+      "name": "cinematic_whoosh",
+      "path": "assets/audio/sfx/whoosh/cinematic_whoosh.mp3",
+      "bytes": 44226
+    },
+    {
+      "category": "whoosh",
+      "name": "fast_whoosh",
+      "path": "assets/audio/sfx/whoosh/fast_whoosh.mp3",
+      "bytes": 29705
+    },
+    {
+      "category": "whoosh",
+      "name": "fire_whoosh",
+      "path": "assets/audio/sfx/whoosh/fire_whoosh.mp3",
+      "bytes": 46740
+    },
+    {
+      "category": "whoosh",
+      "name": "low_slow_whoosh",
+      "path": "assets/audio/sfx/whoosh/low_slow_whoosh.mp3",
+      "bytes": 17775
+    },
+    {
+      "category": "whoosh",
+      "name": "paper_whoosh",
+      "path": "assets/audio/sfx/whoosh/paper_whoosh.mp3",
+      "bytes": 15158
+    },
+    {
+      "category": "whoosh",
+      "name": "whip_whoosh",
+      "path": "assets/audio/sfx/whoosh/whip_whoosh.mp3",
+      "bytes": 4402
+    }
+  ],
+  "bgm": [
+    {
+      "mood": "general",
+      "name": "acoustic",
+      "path": "assets/audio/music/acoustic.mp3",
+      "bytes": 696809
+    },
+    {
+      "mood": "crime_and_suspense",
+      "name": "mystery_ambient",
+      "path": "assets/audio/music/crime_and_suspense/mystery_ambient.mp3",
+      "bytes": 696716
+    },
+    {
+      "mood": "crime_and_suspense",
+      "name": "tension_build",
+      "path": "assets/audio/music/crime_and_suspense/tension_build.mp3",
+      "bytes": 696716
+    },
+    {
+      "mood": "general",
+      "name": "documentary",
+      "path": "assets/audio/music/documentary.mp3",
+      "bytes": 696716
+    },
+    {
+      "mood": "documentary_and_history",
+      "name": "history_serious",
+      "path": "assets/audio/music/documentary_and_history/history_serious.mp3",
+      "bytes": 705068
+    },
+    {
+      "mood": "epic_and_action",
+      "name": "action_drums",
+      "path": "assets/audio/music/epic_and_action/action_drums.mp3",
+      "bytes": 705161
+    },
+    {
+      "mood": "tech_and_corporate",
+      "name": "dark_synth",
+      "path": "assets/audio/music/tech_and_corporate/dark_synth.mp3",
+      "bytes": 705161
+    },
+    {
+      "mood": "tech_and_corporate",
+      "name": "tech_modern",
+      "path": "assets/audio/music/tech_and_corporate/tech_modern.mp3",
+      "bytes": 696716
+    }
+  ]
+}

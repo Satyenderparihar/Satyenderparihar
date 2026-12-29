@@ -1,0 +1,29 @@
+name: Validate AntiGem Plugins
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Strict AntiGem v3 & worker.js validation
+        run: python3 scripts/validate_plugins.py
+      - name: Test all 54 live MCP tools & bundled audio assets
+        run: node scripts/test_mcp_workers.mjs
+      - name: Test all 6 Python CLIs & templates/presets/data JSONs
+        run: python3 scripts/test_python_tools.py
+      - name: Syntax & installer smoke tests
+        run: |
+          python3 -m py_compile scripts/*.py
+          bash -n install-all.sh
+          bash install-all.sh --dry-run
+      - name: Verify README.md and skills-index.json are in sync
+        run: |
+          python3 scripts/update_readme.py
+          python3 scripts/build_skills_index.py
+          git diff --exit-code README.md skills-index.json

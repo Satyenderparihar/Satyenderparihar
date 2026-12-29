@@ -1,0 +1,15 @@
+{
+  "title": "Sample 9:16 Animated Story Short",
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "language": "hinglish",
+  "style": "3d-shorts-skill",
+  "voice": { "provider": "edge-tts", "voice_id": "hi-IN-MadhurNeural", "max_pause_sec": 0.32 },
+  "font": { "family": "Noto Sans Devanagari", "path": "skills/font-installer/assets/fonts/hindi/NotoSansDevanagari-Bold.ttf", "margin_v": 420 },
+  "audio": { "bgm": "assets/audio/music/epic_and_action/action_drums.mp3", "bgm_volume": 0.15, "lufs": -14, "true_peak_dbtp": -1.0 },
+  "beats": [
+    { "id": 1, "start": 0.0, "end": 3.0, "narration": "क्या आपने कभी सोचा है...", "visual": "Dramatic close-up hook", "sfx": "assets/audio/sfx/impact/dramatic_hit_1.mp3" },
+    { "id": 2, "start": 3.0, "end": 8.0, "narration": "एक छोटी सी गलती ने सब बदल दिया!", "visual": "Fast push-in reveal", "sfx": "assets/audio/sfx/whoosh/cinematic_whoosh.mp3" }
+  ]
+}

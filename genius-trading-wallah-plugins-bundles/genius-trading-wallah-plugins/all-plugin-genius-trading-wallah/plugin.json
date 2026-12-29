@@ -1,0 +1,16 @@
+{
+  "id": "all-plugin-genius-trading-wallah",
+  "name": "all-plugin-genius-trading-wallah",
+  "displayName": "GTW · AI Productivity & Writing Utilities",
+  "version": "1.7.0",
+  "description": "3 general AI productivity & writing skills + 6 live MCP tools: Headroom token compression (preserving errors/paths/numbers), bilingual EN+HI email & application drafter, and brand voice-profile analyzer & storage.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/ai-token-saved-with-headroom",
+    "skills/email-and-application-creator-any-topic",
+    "skills/voice-builder"
+  ]
+}

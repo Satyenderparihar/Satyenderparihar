@@ -1,0 +1,133 @@
+{
+  "name": "antigem_plugins",
+  "plugins": [
+    {
+      "path": "rea",
+      "id": "rea",
+      "name": "REA · Reverse Engineering",
+      "version": "1.1.0",
+      "description": "Skill for REA (Reverse Engineer Anything): set it up, check its MCP server, and take apart APKs, Flutter, React Native and native code.",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "android-dev",
+      "id": "android-dev",
+      "name": "Android Development",
+      "version": "1.1.0",
+      "description": "Skill for building Android apps on the phone (Kotlin / Compose, Flutter, React Native): set up the tools, create projects, build and install APKs.",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "browser_skill",
+      "id": "browser_skill",
+      "name": "Browser Automation",
+      "version": "1.0.0",
+      "description": "Skill for doing tasks in AntiGem's built-in browser with the Browser Automation MCP: lock the tab, find elements by ref, click, type, fill forms, search, read pages, and handle dialogs and errors.",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "clippolish",
+      "id": "clippolish",
+      "name": "ClipPolish",
+      "version": "1.4.1",
+      "description": "Skill for the ClipPolish MCP server: polish screen recordings (zooms, captions, blur, styles, export) and make studio videos from scenes, pictures, text and animation timed to a transcript; animate and composite like a VFX app (masks, mattes, adjustment layers, colour looks, corner pin, speed ramps, components, easy recipes); bring in files (shared folder, upload key, links) and give live preview links; write and install ClipPolish plugins.",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "blender-forge",
+      "id": "blender-forge",
+      "name": "Blender Forge · AI 3D Model & Camera Studio",
+      "version": "9.1.0",
+      "description": "Blender Forge turns a sentence into real 3D assets on disk: low-poly GLB/OBJ/STL/USD/USDZ/3MF/Minecraft models, ready-to-run Blender scenes with PBR materials and animated cameras, offline WebGL previews, PNG stills, 360° turntables, keyframe animation, game-ready LODs, baked PBR atlases, 3D print checks, rigs, material scans, anime/toon assets and environment scatter. v9.1 exposes 8 MCP tools — 6 category hubs plus blender_tools discovery and blender_call compatibility — covering 98 actions, with tool-pack presets, approve-first plans, versioned projects, a persistent job queue, AI art direction, timeline 2.0, Bridge 3.0 delta sync, modular game kits, printer profiles and the Bharat content pack. It also bundles 32 MIT-licensed Blender agent skills for modeling, rigging, animation, materials, lighting, rendering, geometry nodes and export QA.",
+      "icon": "icon.png"
+    },
+    {
+      "path": "obsidian-connector",
+      "id": "obsidian-connector",
+      "name": "Obsidian Connector",
+      "version": "1.0.1",
+      "description": "Skill guides for connecting AntiGem to Obsidian vaults (read/search/link notes, two-way Notes sync, chat/artifact/memory export, and obsidian:// deep links).",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "2d-video-editing-studio",
+      "id": "2d-video-editing-studio",
+      "name": "2D Video Editing Studio",
+      "version": "4.6.0",
+      "description": "Senior Video Editor & Autonomous 2D/3D Production Engine (v4.6.0): 6 Official Trained Styles (Finance V4.6 High-Detail 2D Cartoon+3D Cinema MG w/ cinema_blend VFX + --visual-mode + Bold Underlined Type + Zero AI Kickers, Vox V4.6/V5.1 3-Mode 3D Diorama w/ ground_plane=auto + Towering Monuments + Grounded auto_wheel Vehicles + Dual Contact Shadows + Nano Banana 3 Transparent Portraits + vox_pill Captions + VOX QUALITY VIOLATION Gate, Stickman V4.5 Hybrid, Noir V4.2 Pure Image-First 35mm w/ letterbox=0.0 + depth25d/tilt_3d, Doodle V5.1 Broadcast Cinema, Retro Arcade · 92 verified recipes), Global Zero-Repetition Anti-Boring Engine (zero back-to-back transitions/A-B-A ping-pong/camera moves/6 rotating 3D diorama trajectories/layouts/hero sides/entrances + ANTI-REPETITION VIOLATION gate), Universal 14-Archetype Multi-Character Designer (`studio.py character` — 10,000+ looks + custom prompts + CHAR_01..CHAR_04 casts), V4.6 Cutout Edge Scanner (`studio.py consistency` — BOXY_CHOPPED/MAGENTA_BLEED/JAGGED_HALO), 1-Command `studio.py install-skill`, Phase-1 STYLE_REF+CHAR_XX+LOC_XX Lock & Zero-Empty-Scene 5-20+ min Engine, silky 30fps animations, 10-pack topic fonts, 0.0ms Whisper+2ms acoustic sync (`studio.py sync-audit`), Dual-Path Nano Banana 3, optional BGM/SFX toggles, -14 LUFS mastering, and Anti-Offline Shield.",
+      "icon": "icon.png"
+    },
+    {
+      "path": "facebook-automation",
+      "id": "facebook-automation",
+      "name": "Facebook Automation & SEO Studio",
+      "version": "1.9.1",
+      "description": "Pre-Trained Phone (Desktop-on-Phone www.facebook.com & Mobile Touch m.facebook.com) and Desktop Facebook Automation Engine (v1.9.1): Dedicated Feed Posts (Text/Photo/Carousel/Video), Anti-Comment Firewall (strictly never posts into comments), Reels (/reels/create + automatic mobile fallback + video event dispatch), Stories (/stories/create Photo/Video with overlay story_text & Text Story), Real Video/Reel Thumbnail & Cover Uploader, Multiline Formatted Caption Engine (Title + Description + Bullets + CTA + 3-6 #Hashtags), and Zero-Overthinking 1-Call Dispatch, and built-in DeepX Google Flow engine for AI thumbnails, Reel covers and post designs (login check → Agent/Standard question, reliable Agent <-> Standard switching → autopilot, automatic Agent fallback on unusual-activity blocks).",
+      "icon": "icon.png"
+    },
+    {
+      "path": "meta-suite-automation",
+      "id": "meta-suite-automation",
+      "name": "Meta Suite Page Management",
+      "version": "3.0.1",
+      "description": "Master Autonomous Meta Suite Production Engine (v3.0.1): Facebook Page management that posts through Meta Business Suite (business.facebook.com composer, native scheduling, Reels thumbnails, screen locked while working, asks timing / thumbnail / caption approval first, batch projects run to completion, proof screenshot after every post), 1-click publishing & scheduling of Page Reels, Videos, Photos, Stories with custom thumbnails/covers, scheduled-queue manager, viral SEO + Meta algorithm audit, live trend radar (Google/YouTube, Reddit, X), anti-ad organic shield, and built-in DeepX Google Flow media engine (login check → Agent/Standard question, reliable Agent <-> Standard switching → autopilot, automatic Agent fallback on unusual-activity blocks).",
+      "icon": "icon.png"
+    },
+    {
+      "path": "deepx-google-flow",
+      "id": "deepx-google-flow",
+      "name": "DeepX Google Flow Studio (DeepX MCP)",
+      "version": "1.3.1",
+      "description": "DeepX Google Flow Studio & DeepX MCP (v1.3.1): generates images & videos on Google Flow via AntiGem MCP. Fixes phone/Android WebView Standard Mode submit ('Flow did not issue a generation request') with submit-button hit verification, center-coordinate DOM fallback, dynamic rotated-RPC & tile recovery, and automatic Agent Mode fallback. Full Dec 15, 2026 Google Flow UI sync: 14 aspect ratios, Nano Banana 3 Thinking level (Low/Medium/High) & 1k/2k + 2K/4K/8K upscale, 3-tier quota fallback (Nano Banana 3 -> 2.1 -> 2 Lite), Omni 1.2 Flash & Veo 3.1 - Lite, Character Studio 3 official entry points (deepx_open_character_studio + Add media menu / Characters filter / direct route), Avatars/Style/Voices reference tabs, Agent Mode Memory & session history, and scoped UI diagnostics.",
+      "icon": "icon.png"
+    },
+    {
+      "path": "deepdoc",
+      "id": "deepdoc",
+      "name": "DeepDoc · Universal Cinema & Story Video Studio",
+      "version": "3.1.3",
+      "description": "DeepDoc v3.1.3 (Save-Once Private API Key Vault, Audience Background Music Choice, Zero-Leak Universal Guard & Phone-First Millisecond Sync): standalone cross-platform video studio (Android Phone Termux/proot, Windows, macOS, Linux) across 14 universal genres and 10 visual styles. Adds private local API key vault (~/.deepdoc/credentials.json, 0600, engine.py keys set|status|clear — save once, never re-ask, never stored in repos), explicit audience Background Music intake + custom --bgm-audio sidechain-ducked support (bundled BGM, --bgm-audio, --no-bgm, or pure VO), automated zero-personal-data/zero-key leak guard, Cartesia /tts/sse native millisecond word_timestamps + edge-tts WebVTT word DP, Urdu/Devanagari/Latin Banded DP Whisper + Acoustic Pause-Energy DP zero-Whisper phone fallback, --max-pause-sec 0.32 dead-air tightening, 1:1 storyboard beat lock, exact video-probed loudnorm+atrim A/V frame lock (av_delta ~ 0.006s), 1-command engine.py finalize, 28 bundled SFX + 8 BGM beds, 14 flat static-bold fonts, 19-Gate Strict QA (G01-G19), Lock-5 verify-output, and 8-check self-test.",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "youtube-automation",
+      "id": "youtube-automation",
+      "name": "YouTube Automation",
+      "version": "3.2.2",
+      "description": "YouTube Social Media Manager & Studio Automation Engine (v3.2.2): Fixed 7-step YouTube Upload Rulebook (youtube-upload-rules), plain-language user_message prompting on every user-required action, complete Channel Creation & Branding/Customization (Name, Handle, Avatar, Banner, Watermark, About, Keywords, Upload Defaults Basic + Advanced Category/Language/Comments) + Playlists, A/B Test & Compare Thumbnails + Cards/End Screens/Related Short link, live Analytics & Comments, Community Post publishing, processing-lifecycle wait (Upload -> SD Processing -> Checks), calm paced entry without over-tagging, fast sibling .srt/script reuse -> DeepX v1.3.1.",
+      "icon": "icon.png"
+    },
+    {
+      "path": "instagram-automation",
+      "id": "instagram-automation",
+      "name": "Instagram Automation, Cover & SEO Studio",
+      "version": "1.1.2",
+      "description": "Meta-Safe Instagram Automation, Cover/Thumbnail & Pro Reels SEO Studio (v1.1.2): Fast, human-like Desktop & Phone Desktop Mode (980px collapsed-rail, natural touch/pointer taps, top-docked HUD, stale modal self-heal) publishing for Feed Photos, Carousels (1-10), Reels with Profile-Grid-Safe Custom Covers (auto-dismissing Reels modals & detached cover upload), and Stories via Direct Instagram Web, Meta Business Suite Planner (15m-29d, safe save_draft), or Official Instagram Graph API. Pro 2026 Reels Video SEO (7-archetype 5 A/B <=125-char hooks in EN/Hinglish/HI, 5-Surface Search Entity Map, 0-40s Retention Script, 6-Dim Audit + Auto-Fix, Google+YouTube Suggest, multi-source Trend Radar), native MP4/WebP inspector, Ironclad Safety Governor, and built-in DeepX Google Flow v1.3.1.",
+      "icon": "icon.png"
+    },
+    {
+      "path": "trendy-3d-animation",
+      "id": "trendy-3d-animation",
+      "name": "Trendy 3D Animation",
+      "version": "1.4.0",
+      "description": "Trendy 3D Animation (v1.4.0 — Universal Cutaway 3D One-Take Engine, Precision Voice-to-Asset Sync & Zero-NumPy Broadcast QC/Publish Suite for Android + Desktop): Adds Official 17th Style `cutaway_3d` (zero-hardcoding `film.json`, zero-Boolean 2D carver, Desktop Blender 4.x EEVEE Next/Cycles + Android Phone Three.js Web3D player, calm smootherstep Frame-0 loop-back, 180° motion blur) + Sample-Locked Per-Shot TTS & Monotonic DP Voice-to-Asset Sync (`studio.py sync --fix --lock-cues` with word-level `cue:`/`highlight` triggers, hyphen/Hindi Devanagari caption lock, stale-timing refresh, 0ms SW==WebGL shot parity & multilingual semantic prop matching) + Zero-NumPy `studio.py qc --fix`, `sheet`, `sync-check`, `pace --clamp`, `copy-lint` & `repurpose` (SRT/VTT + 16:9/1:1 Publish Kit). Retains <55 MB RAM Eco Mode, ZERO numpy/Chrome/API keys required, 17 Pure Volumetric 3D/2.5D Styles, 8 Rigs, 33 Worlds, 62 Props, 9 Action FX, 15-Gate Critique QA & 11-Gate Release Verification.",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "cutaway-3d-studio",
+      "id": "cutaway-3d-studio",
+      "name": "Cutaway 3D Studio",
+      "version": "1.1.0",
+      "description": "Cutaway 3D Studio (v1.1.0 — Universal Desktop Blender 4.x + Android Phone Three.js Web3D One-Take Cutaway Studio & Broadcast QC Suite): Turn ANY concept into a calm, silky-smooth vertical 9:16 one-take 3D cutaway video (underground shelters, submarines, castles, pyramids, dams, rockets, 'If you..., you have built...' shorts). Zero hardcoding via film.json, pure-math 2D cutaway carver (zero Booleans), 40+ world-space PBR materials, calm smootherstep camera with exact Frame-0 loop-back, rigged 7-head characters (MPFB 163-bone + procedural fallback), 180° shutter motion blur, live-drawing 3D cream outlines & block arrows, 4 caption styles, frame-synced -14 LUFS SFX, PLUS zero-numpy Visual/Loudness QC (--fix 2-pass loudnorm), Contact-Sheet Director, SFX-to-Movement sync-check, calm WPM Voice Pace Guard (atempo), Audio-Anchored cue: binding, AI-slop Copy Linter, SRT/VTT export, 16:9/1:1 cutdowns & Publish Kit.",
+      "icon": "icon.svg"
+    },
+    {
+      "path": "3d-video-editing-studio",
+      "id": "3d-video-editing-studio",
+      "name": "3D Video Editing Studio",
+      "version": "4.0.0",
+      "description": "Cinema Director & Hand-Inked 2.5D/3D Animated Short Studio (v4.0.0 — Zero Empty Space, Zero Roblox Bias): 16 True-3D/2.5D Styles led by Hand-Inked Story Shorts (2D bean-head actors + screen-space WorldInkPass + two-tone hand-painted cel worlds + firing cannons, collapsing bridges, giant storm waves, comic explosions & film-director camera.keys), Body Anatomy X-Ray, Psychology Mind Chamber, Fern/Hoog Documentary Maps, Movie Explain, Live CodeFrames Painterly Anime, Mythology, Stickman, Puppet, Vinyl Sticker, Vox, Doodle, Noir, Arcade, Survival & Roblox; 8 Rigs, 34 Worlds, 62 Props, 9 In-World Action FX, Still-to-Film depthshot.js, Reference Video Watcher (`studio.py watch`), 4-Engine Router & 13-Gate Critique QA.",
+      "icon": "icon.png"
+    }
+  ]
+}

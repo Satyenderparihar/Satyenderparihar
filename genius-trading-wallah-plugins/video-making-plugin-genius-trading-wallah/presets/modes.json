@@ -1,0 +1,14 @@
+{
+  "modes": {
+    "shorts_9x16": { "width": 1080, "height": 1920, "fps": 30, "margin_v": 420, "max_pause_sec": 0.32, "bgm_volume": 0.15, "lufs": -14, "tp": -1.0 },
+    "tutorial_16x9": { "width": 1920, "height": 1080, "fps": 30, "margin_v": 72, "max_pause_sec": 0.45, "bgm_volume": 0.14, "lufs": -14, "tp": -1.0 },
+    "documentary_16x9": { "width": 1920, "height": 1080, "fps": 30, "margin_v": 72, "max_pause_sec": 0.90, "bgm_volume": 0.16, "lufs": -14, "tp": -1.0 }
+  },
+  "style_defaults": {
+    "horror-2d-animation": { "bgm": "assets/audio/music/crime_and_suspense/tension_build.mp3", "font": "Khand" },
+    "mystery-documentary-skill": { "bgm": "assets/audio/music/crime_and_suspense/mystery_ambient.mp3", "font": "Noto Sans Devanagari" },
+    "hindi-historical-documentary-neon4": { "bgm": "assets/audio/music/documentary_and_history/history_serious.mp3", "font": "Yatra One" },
+    "money-explainer-reels": { "bgm": "assets/audio/music/tech_and_corporate/tech_modern.mp3", "font": "Baloo 2" },
+    "3d-shorts-skill": { "bgm": "assets/audio/music/epic_and_action/action_drums.mp3", "font": "Noto Sans Devanagari" }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "skill": "youtube-reel-script-to-shorts",
+  "domain": "video",
+  "positive_triggers": [
+    "Run youtube reel script to shorts on my current project",
+    "Use youtube-reel-script-to-shorts to automate this video task",
+    "Help me with youtube reel script to shorts"
+  ],
+  "negative_triggers": [
+    "What is the weather today?",
+    "Write a random poem about the ocean"
+  ]
+}

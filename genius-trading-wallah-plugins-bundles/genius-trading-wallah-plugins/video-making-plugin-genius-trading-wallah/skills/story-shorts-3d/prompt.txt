@@ -1,0 +1,5 @@
+Make a short
+-------------------
+Give just 30sec script
+-------------------
+Real moving 3D animation, not static images: Build a 3D animated environment with moving elements and a moving 3D camera. Realistic look across the entire scene: Make not only the characters and objects look realistic (no geometric/blocky 3D shapes), but also every prop and surface—wood, grass, trees, foliage, metal, and backgrounds—using photorealistic textures and realistic cutout sprites. Tight 20–40 second pacing with a killer hook. Caption style: Centered, bold white single-word or short-phrase captions with a thick black outline, synced to the voiceover.

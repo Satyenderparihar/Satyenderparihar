@@ -1,0 +1,85 @@
+name: Sync Root README
+
+on:
+  push:
+    branches: [ master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-bundles-root-readme
+  cancel-in-progress: true
+
+jobs:
+  sync-root-readme:
+    if: "!startsWith(github.event.head_commit.message, 'chore(readme):')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync root README.md via GitHub API (zero clone)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: master
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error
+
+          repo = os.environ["REPO"]
+          branch = os.environ["BRANCH"]
+          token = os.environ["GH_TOKEN"]
+
+          def api(path, method="GET", data=None):
+              url = f"https://api.github.com{path}"
+              body = json.dumps(data).encode("utf-8") if data is not None else None
+              req = urllib.request.Request(
+                  url, data=body, method=method,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "Content-Type": "application/json",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.loads(r.read().decode("utf-8"))
+
+          items = api(f"/repos/{repo}/contents?ref={branch}")
+          dirs = sorted(x["name"] for x in items if isinstance(x, dict) and x.get("type") == "dir" and not x["name"].startswith("."))
+
+          lines = [
+              "# 🧩 genius-trading-wallah-plugins-bundles",
+              "",
+              f"Auto-synced index (**{len(dirs)} bundle folder{'s' if len(dirs) != 1 else ''}**). Any folder added, renamed, or deleted updates this README automatically.",
+              "",
+              "| # | Bundle Folder | Open |",
+              "| :-: | :--- | :--- |",
+          ]
+          for i, d in enumerate(dirs, 1):
+              lines.append(f"| {i} | `{d}` | [Browse]({d}/) |")
+          lines.append("")
+          new_text = "\n".join(lines)
+
+          sha = None
+          old_text = ""
+          try:
+              cur = api(f"/repos/{repo}/contents/README.md?ref={branch}")
+              sha = cur.get("sha")
+              old_text = base64.b64decode(cur.get("content", "")).decode("utf-8", errors="ignore")
+          except urllib.error.HTTPError as e:
+              if e.code != 404:
+                  raise
+
+          if old_text == new_text:
+              print("Root README.md already up to date.")
+          else:
+              payload = {
+                  "message": "chore(readme): sync root README.md",
+                  "content": base64.b64encode(new_text.encode("utf-8")).decode("ascii"),
+                  "branch": branch,
+              }
+              if sha:
+                  payload["sha"] = sha
+              api(f"/repos/{repo}/contents/README.md", "PUT", payload)
+              print(f"Updated root README.md with {len(dirs)} folders!")
+          PY

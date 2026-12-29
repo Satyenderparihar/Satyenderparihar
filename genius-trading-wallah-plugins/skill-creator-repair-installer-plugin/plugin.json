@@ -1,0 +1,30 @@
+{
+  "id": "skill-creator-repair-installer-plugin",
+  "name": "skill-creator-repair-installer-plugin",
+  "displayName": "GTW · Skill & Plugin Creator Toolkit",
+  "version": "1.3.0",
+  "description": "11 developer toolkit skills + 6 live MCP tools: create, validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/skill-creator-repair-installer-plugin",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/plu",
+    "skills/plugin-creator",
+    "skills/plugin-cross-platform-tester",
+    "skills/plugin-version-releaser",
+    "skills/skill-creator-autometically",
+    "skills/skill-creator-plugin",
+    "skills/skill-duplicate-merger",
+    "skills/skill-installer",
+    "skills/skill-plugin-creator-repair-installer",
+    "skills/skill-repair",
+    "skills/skill-to-mcp-converter"
+  ],
+  "suggestedPrompts": [
+    "Create a new Antigravity skill for automating my daily workflow",
+    "Repair my broken skill or plugin and fix its YAML frontmatter",
+    "Package my skills into a Genius Trading Wallah plugin and push to GitHub",
+    "Install a skill or plugin from a GitHub repository"
+  ]
+}

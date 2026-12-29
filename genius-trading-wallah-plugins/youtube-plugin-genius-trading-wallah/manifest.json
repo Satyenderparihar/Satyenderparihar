@@ -1,0 +1,210 @@
+{
+  "manifest_version": 3,
+  "id": "youtube-plugin-genius-trading-wallah",
+  "name": "GTW · YouTube Growth, Short-Form & Video-to-Notes",
+  "version": "1.9.0",
+  "description": "25 YouTube & short-form creator skills + 7 live MCP tools: universal video-to-notes guide, SEO optimizer, viral hooks & scripts, competitor outlier analyzer, A/B title/thumbnail linter, YouTube chapter validator, retention/edit CLI tools, yt-dlp research, and Reels/Shorts engines.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "youtube",
+    "seo",
+    "shorts",
+    "reels",
+    "viral-hooks",
+    "yt-dlp",
+    "video-to-notes",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "permissions": [
+    "storage"
+  ],
+  "mcp_tools": [
+    {
+      "name": "gtw_yt_status",
+      "description": "Show plugin status, all 25 skills, and saved SEO packages count.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_yt_validate_chapters",
+      "description": "Validate YouTube chapters strictly (00:00 start, >=3 chapters, ascending order, >=10s gaps, optional video duration bounds).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "chapters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "time": {},
+                "title": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "time",
+                "title"
+              ]
+            }
+          },
+          "video_duration_sec": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "chapters"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_yt_lint_title",
+      "description": "Score a YouTube title for mobile truncation (55-char preview), power words, ALL-CAPS overuse, and duplicate words vs thumbnail text.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "thumbnail_text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_yt_score_idea",
+      "description": "Score a video idea across demand, hook, emotion, visual, and gap (0-2 each, total /10) and return verdict.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string"
+          },
+          "demand": {
+            "type": "number"
+          },
+          "hook": {
+            "type": "number"
+          },
+          "emotion": {
+            "type": "number"
+          },
+          "visual": {
+            "type": "number"
+          },
+          "gap": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "demand",
+          "hook",
+          "emotion",
+          "visual",
+          "gap"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_yt_calc_outliers",
+      "description": "Compute median views and outlier ratios (>=2.5x breakout) for a list of competitor videos.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "videos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "views": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "title",
+                "views"
+              ]
+            }
+          }
+        },
+        "required": [
+          "videos"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_yt_score_hook",
+      "description": "Score an opening hook line for length, spoken duration, power words, curiosity punctuation, and fluff phrases.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "hook": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "hook"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_yt_build_seo_package",
+      "description": "Build a formatted YouTube SEO description, tags, hashtags, validated chapters, and optionally save to chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "chapters": {
+            "type": "array"
+          },
+          "video_duration_sec": {
+            "type": "number"
+          },
+          "save": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

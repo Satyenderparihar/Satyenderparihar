@@ -1,0 +1,15 @@
+{
+  "name": "pc-plugin-genius-trading-wallah",
+  "version": "1.5.0",
+  "description": "5 PC & cross-device maintenance skills by Genius Trading Wallah: 3-stage SHA-256 duplicate file finder (any device), disk cleaner, RAM booster, system updater, and all-in-one PC Optimizer master launcher.",
+  "author": {
+    "name": "Genius Trading Wallah (Satyenderparihar)"
+  },
+  "skills": [
+    "./skills/duplicate-file-finder-any-device",
+    "./skills/pc-disk-cleaner",
+    "./skills/pc-optimizer-master",
+    "./skills/pc-ram-booster",
+    "./skills/pc-system-updater"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "manifest_version": 3,
+  "id": "video-editors-plugin-genius-trading-wallah",
+  "name": "GTW · Video Editors & Post-Production",
+  "version": "1.8.0",
+  "description": "9 autonomous video & audio editing skills + 6 live MCP tools + 28 bundled SFX + 8 mood BGM beds: end-to-end raw editor, AI Shorts clipper, drift-free jump-cuts, Devanagari-safe captions, -14 LUFS loudness & ducking, voiceover master, compressor, universal downloader, and watermark cleaner.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "video-editor",
+    "ffmpeg",
+    "captions",
+    "jumpcut",
+    "thumbnail",
+    "voiceover",
+    "downloader",
+    "genius-trading-wallah"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "worker": "worker.js",
+  "mcp_tools": [
+    {
+      "name": "gtw_ve_status",
+      "description": "Show plugin status, 9 skills, editing mode presets, compression presets, and bundled audio summary.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_ve_list_audio",
+      "description": "List bundled SFX/BGM catalog summary (28 SFX + 8 mood BGM beds).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_ve_build_jumpcut_cmd",
+      "description": "Generate FFmpeg silence-detection command or drift-free single filter_complex trim/atrim/concat jump-cut command from speech segments.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input_path": {
+            "type": "string"
+          },
+          "output_path": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "tutorial",
+              "documentary",
+              "shorts"
+            ]
+          },
+          "segments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "start",
+                "end"
+              ]
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_ve_build_compress_cmd",
+      "description": "Calculate exact target-MB bitrate or apply platform preset (whatsapp, telegram, reels, youtube) and return FFmpeg H.264/yuv420p/faststart command.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input_path": {
+            "type": "string"
+          },
+          "output_path": {
+            "type": "string"
+          },
+          "preset": {
+            "type": "string",
+            "enum": [
+              "whatsapp",
+              "telegram",
+              "reels",
+              "youtube"
+            ]
+          },
+          "target_mb": {
+            "type": "number"
+          },
+          "duration_sec": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_ve_build_master_cmd",
+      "description": "Build voice cleanup, optional sidechain-ducked BGM, and -14 LUFS / -1.0 dBTP mastering FFmpeg commands.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "vo_path": {
+            "type": "string"
+          },
+          "bgm_path": {
+            "type": "string"
+          },
+          "output_path": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "tutorial",
+              "documentary",
+              "shorts"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_ve_build_qa_cmd",
+      "description": "Return ffprobe, ebur128 loudness, and 3x3 contact sheet verification commands for 12-Gate QA.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "video_path": {
+            "type": "string"
+          },
+          "sheet_path": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "total": 21,
+  "formulas": [
+    { "id": "H01", "category": "curiosity", "template": "99% लोग {TOPIC} में यही एक बड़ी गलती करते हैं।" },
+    { "id": "H02", "category": "contrarian", "template": "{COMMON_ADVICE} बंद करो — असली तरीका ये है।" },
+    { "id": "H03", "category": "proof", "template": "मैंने {TIMEFRAME} में {RESULT} कैसे किया? पूरा सच।" },
+    { "id": "H04", "category": "warning", "template": "अगर आप {ACTION} कर रहे हैं, तो अभी रुक जाइए!" },
+    { "id": "H05", "category": "mystery", "template": "{PLACE/YEAR} की वो रात, जिसका जवाब आज तक नहीं मिला..." },
+    { "id": "H06", "category": "comparison", "template": "{OPTION_A} vs {OPTION_B}: पैसे के लिए कौन जीतता है?" },
+    { "id": "H07", "category": "secret", "template": "{INDUSTRY} कभी नहीं चाहता कि आपको ये {NUMBER} बातें पता चलें।" },
+    { "id": "H08", "category": "question", "template": "क्या सच में {SURPRISING_CLAIM} संभव है?" },
+    { "id": "H09", "category": "money", "template": "₹{AMOUNT} बचाने का सबसे आसान नियम जो कोई नहीं बताता।" },
+    { "id": "H10", "category": "story", "template": "शुरुआत में सबने मज़ाक उड़ाया, फिर {TWIST} हुआ..." },
+    { "id": "H11", "category": "list", "template": "{NUMBER} tools जो आपका {HOURS} घंटे का काम {MINUTES} मिनट में करेंगे।" },
+    { "id": "H12", "category": "speed", "template": "सिर्फ़ 60 सेकंड में पूरा {TOPIC} समझ जाओगे।" },
+    { "id": "H13", "category": "mistake_cost", "template": "इस एक गलती की कीमत थी ₹{LOSS}!" },
+    { "id": "H14", "category": "hidden_cost", "template": "{FREE_THING} असल में फ्री नहीं है — ये है छुपा हुआ खर्च।" },
+    { "id": "H15", "category": "transformation", "template": "पहले {BEFORE} था — सिर्फ़ {DAYS} दिन बाद {AFTER}!" },
+    { "id": "H16", "category": "myth_bust", "template": "Stop believing {MYTH} — data कुछ और कहता है।" },
+    { "id": "H17", "category": "insider", "template": "10 साल के {ROLE} ने बताया असली राज़।" },
+    { "id": "H18", "category": "challenge", "template": "मैंने {DAYS} दिन सिर्फ़ {CONSTRAINT} के साथ try किया..." },
+    { "id": "H19", "category": "urgency", "template": "{YEAR} खत्म होने से पहले ये {NUMBER} बदलाव ज़रूर करो।" },
+    { "id": "H20", "category": "paradox", "template": "{BIG_THING} सबसे ताकतवर था, फिर भी {COLLAPSE} क्यों?" },
+    { "id": "H21", "category": "direct_payoff", "template": "इस वीडियो के अंत तक आप {SKILL} खुद बना लोगे।" }
+  ]
+}

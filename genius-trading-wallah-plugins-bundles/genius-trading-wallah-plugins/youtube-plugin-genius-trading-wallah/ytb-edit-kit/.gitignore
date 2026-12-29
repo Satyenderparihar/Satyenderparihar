@@ -1,0 +1,13 @@
+# secrets
+.env
+tools/.env
+# your downloads and media stay local
+research/*
+!research/.gitkeep
+*.mp4
+*.mp3
+*.wav
+__pycache__/
+sfx/*
+!sfx/README.md
+videos/

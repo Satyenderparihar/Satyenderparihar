@@ -1,0 +1,16 @@
+{
+  "title": "Sample 16:9 Documentary Explainer",
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "language": "hindi",
+  "style": "documentary-2d-animation",
+  "voice": { "provider": "edge-tts", "voice_id": "hi-IN-MadhurNeural", "max_pause_sec": 0.45 },
+  "font": { "family": "Noto Sans Devanagari", "path": "skills/font-installer/assets/fonts/hindi/NotoSansDevanagari-Bold.ttf", "margin_v": 72 },
+  "audio": { "bgm": "assets/audio/music/documentary_and_history/history_serious.mp3", "bgm_volume": 0.16, "lufs": -14, "true_peak_dbtp": -1.0 },
+  "chapters": [
+    { "time": "00:00", "title": "Opening Hook" },
+    { "time": "00:35", "title": "Background & Mystery" },
+    { "time": "02:10", "title": "The Turning Point" }
+  ]
+}

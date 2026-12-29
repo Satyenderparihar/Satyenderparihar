@@ -1,0 +1,29 @@
+{
+  "id": "video-making-plugin-genius-trading-wallah",
+  "name": "video-making-plugin-genius-trading-wallah",
+  "displayName": "GTW · Video Making & Animation Studio",
+  "version": "1.11.0",
+  "description": "16 video making & animation skills + 8 live MCP tools + 32 fonts + 28 SFX + 8 BGM + AntiGem's real loop & QA engines (`antigravity_loop.py`, `antigravity-bulk-loop.py`, `critique.py`, `qa_validator.py`).",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/3d-shorts-skill",
+    "skills/anil-digital-services",
+    "skills/documentary-2d-animation",
+    "skills/evidence-board-doc",
+    "skills/font-installer",
+    "skills/growkaz-cutout-tales",
+    "skills/hindi-historical-documentary-neon4",
+    "skills/horror-2d-animation",
+    "skills/kids-motivation-2d",
+    "skills/money-explainer-reels",
+    "skills/moneyprinter-turbo-shorts",
+    "skills/mystery-documentary-skill",
+    "skills/shadow-puppet-theatre",
+    "skills/story-shorts-3d",
+    "skills/video-making",
+    "skills/video-making-plugin"
+  ]
+}

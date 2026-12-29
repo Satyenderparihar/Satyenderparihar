@@ -1,0 +1,701 @@
+{
+  "total": 87,
+  "skills": [
+    {
+      "id": "ai-token-saved-with-headroom",
+      "name": "ai-token-saved-with-headroom",
+      "description": "Compression proxy stripping repetitive terminal logs and raw JSON payloads before hitting context. (📉 Context Compressor)",
+      "plugin": "all-plugin-genius-trading-wallah",
+      "antigem_path": "all-plugin-genius-trading-wallah/skills/ai-token-saved-with-headroom.md",
+      "path": "all-plugin-genius-trading-wallah/skills/ai-token-saved-with-headroom/SKILL.md"
+    },
+    {
+      "id": "email-and-application-creator-any-topic",
+      "name": "email-and-application-creator-any-topic",
+      "description": "Automatically researches official contacts, guidelines, or relevant details for ANY topic (banks, telecom, government, police/department leave applications, business, client outreach, tech support, or general complaints/requests) and drafts ultra-detailed, bilingual (English + Hindi) professional emails or official applications in two separate copy-friendly Markdown code blocks. Use whenever the user asks to write or create an email or application on any topic.",
+      "plugin": "all-plugin-genius-trading-wallah",
+      "antigem_path": "all-plugin-genius-trading-wallah/skills/email-and-application-creator-any-topic.md",
+      "path": "all-plugin-genius-trading-wallah/skills/email-and-application-creator-any-topic/SKILL.md"
+    },
+    {
+      "id": "voice-builder",
+      "name": "voice-builder",
+      "description": "Build a personalised voice profile inside a Codex or Claude project from a short interview plus 3 to 5 sample pieces of writing. Works for any content format: LinkedIn posts, newsletters, essays, emails, blog posts, tweets, or any other published writing. Use this skill at the start of any project where the user wants the assistant to learn who they are and how they write before drafting new content. Trigger whenever the user says \\\"build my voice\\\", \\\"learn my voice\\\", \\\"set up my content system\\\", \\\"onboard me\\\", \\\"train on my writing\\\", \\\"train on my posts\\\", \\\"I want Claude to sound like me\\\", or drops a batch of writing samples into chat at the start of a project. Also trigger for first-time users who need a voice foundation before writing anything. Always produces two files (about-me.md and voice.md) saved into the project root.",
+      "plugin": "all-plugin-genius-trading-wallah",
+      "antigem_path": "all-plugin-genius-trading-wallah/skills/voice-builder.md",
+      "path": "all-plugin-genius-trading-wallah/skills/voice-builder/SKILL.md"
+    },
+    {
+      "id": "disk-space-analyzer",
+      "name": "disk-space-analyzer",
+      "description": "Scans any drive or folder (C:\\\\, D:\\\\, or Mobile storage) and reports the largest folders and files taking up disk space. Use whenever the user asks \\\"check disk space\\\", \\\"what is taking up space on D drive\\\", or \\\"disk space analyzer\\\".",
+      "plugin": "android-plugin-genius-trading-wallah",
+      "antigem_path": "android-plugin-genius-trading-wallah/skills/disk-space-analyzer.md",
+      "path": "android-plugin-genius-trading-wallah/skills/disk-space-analyzer/SKILL.md"
+    },
+    {
+      "id": "download-folder-auto-sorter",
+      "name": "download-folder-auto-sorter",
+      "description": "Automatically sorts messy Downloads folders into clean, contextual emoji-named subfolders (Videos, Photos, PDFs, Archives, Scripts, Audio) without deleting any files. Use whenever the user asks to \\\"sort downloads\\\", \\\"organize downloads folder\\\", or \\\"clean up downloads\\\".",
+      "plugin": "android-plugin-genius-trading-wallah",
+      "antigem_path": "android-plugin-genius-trading-wallah/skills/download-folder-auto-sorter.md",
+      "path": "android-plugin-genius-trading-wallah/skills/download-folder-auto-sorter/SKILL.md"
+    },
+    {
+      "id": "prompt-to-mini-app-builder",
+      "name": "prompt-to-mini-app-builder",
+      "description": "Builds offline-first, single-file HTML/CSS/JS mini web apps and interactive tools from a 1-line idea. Use when creating calculators, trackers, converters, dashboards, or quick UI tools.",
+      "plugin": "android-plugin-genius-trading-wallah",
+      "antigem_path": "android-plugin-genius-trading-wallah/skills/prompt-to-mini-app-builder.md",
+      "path": "android-plugin-genius-trading-wallah/skills/prompt-to-mini-app-builder/SKILL.md"
+    },
+    {
+      "id": "duplicate-file-finder-any-device",
+      "name": "duplicate-file-finder-any-device",
+      "description": "Safely scans any folder or drive for duplicate files (videos, images, documents, audio) using size + SHA-256 hashing and automatically moves duplicates to a safe backup folder without ever deleting any user files. Use whenever the user asks to \\\"find duplicate files\\\", \\\"duplicate videos/photos dhundho\\\", \\\"clean duplicate files\\\", or \\\"remove duplicates safely\\\".",
+      "plugin": "pc-plugin-genius-trading-wallah",
+      "antigem_path": "pc-plugin-genius-trading-wallah/skills/duplicate-file-finder-any-device.md",
+      "path": "pc-plugin-genius-trading-wallah/skills/duplicate-file-finder-any-device/SKILL.md"
+    },
+    {
+      "id": "pc-disk-cleaner",
+      "name": "pc-disk-cleaner",
+      "description": "Clean Windows Temp, cache, and junk files safely using D:\\\\Antigravity\\\\PC-Optimizer\\\\Disk_Cleaner. Use when the user asks to clean PC junk, free C drive space, or run disk cleaner.",
+      "plugin": "pc-plugin-genius-trading-wallah",
+      "antigem_path": "pc-plugin-genius-trading-wallah/skills/pc-disk-cleaner.md",
+      "path": "pc-plugin-genius-trading-wallah/skills/pc-disk-cleaner/SKILL.md"
+    },
+    {
+      "id": "pc-optimizer-master",
+      "name": "pc-optimizer-master",
+      "description": "All-in-one PC Optimizer launcher and health report using D:\\\\Antigravity\\\\PC-Optimizer\\\\PC_Optimizer_Menu.bat and Logs_and_Reports. Use when the user asks for full PC optimization or PC health check.",
+      "plugin": "pc-plugin-genius-trading-wallah",
+      "antigem_path": "pc-plugin-genius-trading-wallah/skills/pc-optimizer-master.md",
+      "path": "pc-plugin-genius-trading-wallah/skills/pc-optimizer-master/SKILL.md"
+    },
+    {
+      "id": "pc-ram-booster",
+      "name": "pc-ram-booster",
+      "description": "Optimize Windows RAM and background processes using D:\\\\Antigravity\\\\PC-Optimizer\\\\RAM_Booster and silent_boost.vbs. Use when the user asks to boost RAM, speed up PC, or reduce memory usage.",
+      "plugin": "pc-plugin-genius-trading-wallah",
+      "antigem_path": "pc-plugin-genius-trading-wallah/skills/pc-ram-booster.md",
+      "path": "pc-plugin-genius-trading-wallah/skills/pc-ram-booster/SKILL.md"
+    },
+    {
+      "id": "pc-system-updater",
+      "name": "pc-system-updater",
+      "description": "Update installed Windows apps and system packages using D:\\\\Antigravity\\\\PC-Optimizer\\\\System_Updater and Total_PC_Updater.bat. Use when the user asks to update PC apps or run system updater.",
+      "plugin": "pc-plugin-genius-trading-wallah",
+      "antigem_path": "pc-plugin-genius-trading-wallah/skills/pc-system-updater.md",
+      "path": "pc-plugin-genius-trading-wallah/skills/pc-system-updater/SKILL.md"
+    },
+    {
+      "id": "canva-brand-check",
+      "name": "canva-brand-check",
+      "description": "Check a Canva design against a brand kit and report where it diverges — off-palette colors, non-brand fonts, logo misuse, and off-tone copy. Read-only; makes no changes. Use when the user asks \\\"is this on brand\\\", \\\"check this against our brand kit\\\", \\\"do a brand review\\\", \\\"does this match our brand guidelines\\\", or \\\"brand-check my design\\\".",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-brand-check.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-brand-check/SKILL.md"
+    },
+    {
+      "id": "canva-bulk-create",
+      "name": "canva-bulk-create",
+      "description": "Bulk-create Canva designs from tabular data using a brand template with autofill fields, producing one design per row. Use when users say \\\"bulk create designs from this CSV\\\", \\\"generate one design per row\\\", \\\"create a design for each product\\\", \\\"batch generate from a template\\\", or \\\"autofill a template from a spreadsheet\\\". Accepts any tabular data source — uploaded files, pasted tables, JSON, or URLs.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-bulk-create.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-bulk-create/SKILL.md"
+    },
+    {
+      "id": "canva-bulk-quote-maker",
+      "name": "canva-bulk-quote-maker",
+      "description": "Batch-generates branded social media quote posts from a CSV or list of quotes using Canva Brand Templates (autofill-design) or Python Pillow templates. Use whenever the user asks to \\\"make bulk quote posts\\\", \\\"create 50 quote images\\\", or \\\"quotes CSV se posts banao\\\".",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-bulk-quote-maker.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-bulk-quote-maker/SKILL.md"
+    },
+    {
+      "id": "canva-cli",
+      "name": "canva-cli",
+      "description": "Use the Canva CLI (`canva api`) for Canva REST API workflows with local files, scripts, and coding agents. Use when the request needs direct, programmatic work with Canva designs, folders, assets, exports, or other REST API resources.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-cli.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-cli/SKILL.md"
+    },
+    {
+      "id": "canva-design-feedback",
+      "name": "canva-design-feedback",
+      "description": "Read a Canva design and return structured, actionable design feedback — visual hierarchy, copy/messaging, layout & spacing, consistency, readability, and accessibility. Read-only; makes no changes to the design. Use when the user asks to \\\"review my design\\\", \\\"give me feedback on this\\\", \\\"critique my deck/poster/flyer\\\", \\\"how can I improve this design\\\", or \\\"what's wrong with this slide\\\".",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-design-feedback.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-design-feedback/SKILL.md"
+    },
+    {
+      "id": "canva-edit-design",
+      "name": "canva-edit-design",
+      "description": "Make edits to an existing Canva design — change or fix text, replace/insert/delete images and videos, reformat text (size, weight, style, color, alignment, lists, line height), reposition or resize elements, and update the title. Use when the user wants to change, edit, update, fix, translate, replace, or reformat content in a specific Canva design. This is the safe edit engine that other Canva skills (e.g. implement-feedback) build on.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-edit-design.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-edit-design/SKILL.md"
+    },
+    {
+      "id": "canva-implement-feedback",
+      "name": "canva-implement-feedback",
+      "description": "Implement reviewer feedback on a Canva design. Reads all comment threads, synthesises what reviewers want, makes the clear-cut changes directly, and flags anything that needs a human decision. Use when the user asks to \\\"implement feedback on my deck\\\", \\\"address comments on a design\\\", \\\"apply review feedback\\\", \\\"fix the comments on my presentation\\\", or \\\"implement the feedback\\\".",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-implement-feedback.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-implement-feedback/SKILL.md"
+    },
+    {
+      "id": "canva-plugin",
+      "name": "canva-plugin",
+      "description": "Alias launcher for Canva Plugin — displays all 10 Genius Trading Wallah Canva skills and opens the 1-click selection popup whenever the user types /canva-plugin.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-plugin.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-plugin/SKILL.md"
+    },
+    {
+      "id": "canva-resize-for-social-media",
+      "name": "canva-resize-for-social-media",
+      "description": "Create channel-ready variants of an existing Canva campaign design. Use when users ask to resize or adapt one campaign for multiple social platforms, produce variants for each channel, turn landscape creative into vertical or square formats, create platform-specific versions, or prepare TikTok, Instagram, LinkedIn, Facebook, YouTube, Pinterest, X, or custom-dimension variations. When they ask for each channel or platform-ready variants and do not name placements or dimensions, use the default channel set in references/channel-formats.md. A named platform plus placement uses that file's lookup table. This skill creates resized copies and returns edit links; use edit-design separately when the user asks to recompose, adjust crop or safe areas, change copy, or use generative fill.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-resize-for-social-media.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-resize-for-social-media/SKILL.md"
+    },
+    {
+      "id": "canva",
+      "name": "canva",
+      "description": "Master launcher and menu for all Genius Trading Wallah Canva skills. Use whenever the user types /canva or asks to list, choose, or start any Canva skill without remembering exact skill names.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva/SKILL.md"
+    },
+    {
+      "id": "claude-youtube",
+      "name": "claude-youtube",
+      "description": "The ultimate YouTube creator skill. Covers channel audits, video SEO, retention-engineered scripts, hook writing, thumbnail briefs, content strategy, content calendars, Shorts optimisation, analytics interpretation, monetisation planning, competitor research, cross-platform repurposing, upload metadata packages, and data-driven video idea generation. Triggers on: \\\"youtube\\\", \\\"channel\\\", \\\"video\\\", \\\"views\\\", \\\"subscribers\\\", \\\"watch time\\\", \\\"shorts\\\", \\\"thumbnail\\\", \\\"CTR\\\", \\\"retention\\\", \\\"monetize\\\", \\\"script\\\", \\\"hook\\\", \\\"upload\\\", \\\"youtube audit\\\", \\\"video ideas\\\", \\\"content calendar\\\", \\\"competitor analysis\\\", \\\"repurpose video\\\", \\\"youtube seo\\\", \\\"youtube strategy\\\", \\\"youtube analytics\\\".",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/claude-youtube.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/claude-youtube/SKILL.md"
+    },
+    {
+      "id": "last30days-trend-scanner",
+      "name": "last30days-trend-scanner",
+      "description": "Scan Reddit, YouTube, X, and Hacker News over the last 30 days for breakout viral topics, audience pain points, and sentiment shifts to generate timely video ideas.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
+    },
+    {
+      "id": "video-link-to-notes-everything",
+      "name": "video-link-to-notes-everything",
+      "description": "Convert ANY video source—YouTube, Instagram, Facebook, X/Twitter, TikTok, Google Drive, direct video URLs, 1,000+ yt-dlp supported sites, or local gallery video file paths (Shorts or long video)—into a comprehensive, zero-skip Markdown (.md) guide with full transcript/script, extracted web links, verbatim prompts/commands, and crisp 4K-quality screenshots of key moments. Use whenever the user shares any video link or local video file path and asks for a guide, notes, or documentation.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything/SKILL.md"
+    },
+    {
+      "id": "viral-captions-and-ctas",
+      "name": "viral-captions-and-ctas",
+      "description": "Write captions, on-screen text, hashtags, and CTAs for short-form video that earn saves and sends without tripping engagement-bait penalties. Use when someone asks for a viral caption, an instagram caption or tiktok caption or video caption, wants to fix a weak cta or call to action, asks about hashtag strategy and whether to add hashtags, wonders what the right pinned comment or comment seeding play is, or needs a gut check on whether their copy is engagement bait. Covers caption length sweet spots per platform, the first-line cutoff, on-screen text patterns for muted watching, native versus cross-posted copy, how hashtags actually work now, send-driving and save-driving CTAs, pinned comment tactics, and the anti-patterns that suppress reach. Pattern-based guidance grounded in how captions and CTAs tend to perform; it improves the odds, it does not guarantee virality.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-captions-and-ctas.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-captions-and-ctas/SKILL.md"
+    },
+    {
+      "id": "viral-hooks",
+      "name": "viral-hooks",
+      "description": "Write and critique viral hooks for short-form video: the opening 1 to 3 seconds that decide whether anything else gets seen. Use this when you need a batch of hook ideas for a video, want to make a weak opening line stronger, are picking which hook archetype fits an idea, or want a critique of a draft hook against proven patterns. Covers the three-layer hook (visual, verbal, on-screen text), the named-creator frameworks (Kallaway, MrBeast, Hormozi, Brunson, Koe, Welsh, Bush, Galloway), scroll-stopping hook tactics, and the anti-patterns that tank first-three-seconds retention. Works across TikTok, Reels, and Shorts. Pattern-based guidance that improves the odds. It does not guarantee virality.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-hooks.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-hooks/SKILL.md"
+    },
+    {
+      "id": "viral-idea-validator",
+      "name": "viral-idea-validator",
+      "description": "Validate video, content, or product ideas against real community signals, search intent, competitor outliers, and audience retention potential before investing production time.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-idea-validator.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-idea-validator/SKILL.md"
+    },
+    {
+      "id": "viral-instagram-reels",
+      "name": "viral-instagram-reels",
+      "description": "Plan, write, and diagnose Instagram Reels that earn cold-audience reach. Use whenever someone wants a reels script or reels hook for a specific Reel, is debugging why a Reel flopped, wants to know if a draft is worth testing with Trial Reels before going public, or needs a reels caption tuned for the post-hashtag instagram algorithm. Built around what Mosseri has publicly named as the signal hierarchy (watch time, sends per reach, likes per reach), the Trial Reels test-then-publish loop, the Original Content Guidelines and 30-day recovery window, the Edits app, and Reels Insights metrics (skip rate, share rate, followers from this post). Covers a Reels-specific reels strategy: send-driving CTAs, originality without watermarks, audio licensing by account type, captions as the primary SEO signal, and the anti-patterns that quietly cap distribution. Pattern-based guidance, not a virality promise.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-instagram-reels.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-instagram-reels/SKILL.md"
+    },
+    {
+      "id": "viral-short-form-ideas",
+      "name": "viral-short-form-ideas",
+      "description": "Generate short-form video ideas at volume and stop the blank-page problem for good. Use whenever someone says they're stuck for ideas, asks for 20 TikTok ideas or Reels ideas or YouTube Shorts ideas for their niche, wants a content brainstorm, needs help building a content pillar system or content matrix, wants to turn one idea into 5 angles, asks what to post this week, or wants a real idea generator workflow instead of staring at a notes app. Runs the systems prolific creators actually use: pillars, mining (comments, Reddit, search autocomplete, competitor outliers), repurposing, evergreen vs trend balance. Pattern-based guidance grounded in how short-form ideation tends to work; never run out of ideas is the goal, virality is not promised.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form-ideas.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form-ideas/SKILL.md"
+    },
+    {
+      "id": "viral-short-form",
+      "name": "viral-short-form",
+      "description": "Brainstorm and write high-retention short-form video and carousel content for TikTok, Reels, and YouTube Shorts. Use whenever someone wants viral hook ideas, a video script or outline, content concepts for a product or topic, or wants to critique and improve a draft hook or script. Works for any short-form format: talking head, demo, unboxing, before/after, tutorial, storytime, listicle, carousel, or meme. Produces several diverse hook options from proven patterns, structures scripts for retention (hook, escalation, payoff, CTA), and adapts to each platform. Pattern-based guidance grounded in how short-form tends to perform; it improves the odds, it does not guarantee virality.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form/SKILL.md"
+    },
+    {
+      "id": "youtube-ab-title-thumbnail-tester",
+      "name": "youtube-ab-title-thumbnail-tester",
+      "description": "Generate 3–5 complementary high-CTR Title + Thumbnail Hook pairs for YouTube A/B testing, checking mobile truncation, curiosity gap, and zero text duplication.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-ab-title-thumbnail-tester.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-ab-title-thumbnail-tester/SKILL.md"
+    },
+    {
+      "id": "youtube-chapters-timestamps",
+      "name": "youtube-chapters-timestamps",
+      "description": "Generate validated 00:00 YouTube chapters, concise section titles, and SEO-friendly video descriptions strictly from real transcript/subtitle timestamps.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-chapters-timestamps.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-chapters-timestamps/SKILL.md"
+    },
+    {
+      "id": "youtube-comment-sentiment-bot",
+      "name": "youtube-comment-sentiment-bot",
+      "description": "Analyzes YouTube video comments (via yt_comments MCP or pasted text) to extract audience sentiment, top repeated questions, complaints, and next viral video ideas. Use whenever the user asks to \\\"analyze YouTube comments\\\", \\\"find video ideas from comments\\\", or \\\"comment sentiment check\\\".",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-comment-sentiment-bot.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-comment-sentiment-bot/SKILL.md"
+    },
+    {
+      "id": "youtube-community-poll-engine",
+      "name": "youtube-community-poll-engine",
+      "description": "Generate high-engagement YouTube Community polls, quiz posts, image-post ideas, and pinned comment hooks to warm up subscribers between uploads.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-community-poll-engine.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-community-poll-engine/SKILL.md"
+    },
+    {
+      "id": "youtube-competitor-spy",
+      "name": "youtube-competitor-spy",
+      "description": "Analyze competitor YouTube channels for outlier videos (views vs channel median), title formulas, thumbnail styles, upload cadence, and untapped content gaps.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-competitor-spy.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-competitor-spy/SKILL.md"
+    },
+    {
+      "id": "youtube-reel-script-to-shorts",
+      "name": "youtube-reel-script-to-shorts",
+      "description": "Generates 60-second viral YouTube Shorts and Instagram Reel scripts with hooks, scene-by-scene visual prompts, and SEO metadata from any topic or video link. Use when creating Shorts, Reels, or short-form video scripts.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-reel-script-to-shorts.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-reel-script-to-shorts/SKILL.md"
+    },
+    {
+      "id": "youtube-seo-optimizer",
+      "name": "youtube-seo-optimizer",
+      "description": "Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, descriptions, tags, hashtags, chapters, and audit fixes. Use for new or underperforming content.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-seo-optimizer.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-seo-optimizer/SKILL.md"
+    },
+    {
+      "id": "youtube-transcript-extractor",
+      "name": "youtube-transcript-extractor",
+      "description": "Extract YouTube transcripts and auto-generated subtitles in seconds without an API key or headless browser using jdepoix/youtube-transcript-api (Python API and CLI). Supports multi-language selection, translation, JSON output, and competitor video breakdown workflows. Use whenever the user asks to fetch a YouTube transcript, grab subtitles, analyze why a video went viral from its transcript, or batch-extract captions.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-transcript-extractor.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-transcript-extractor/SKILL.md"
+    },
+    {
+      "id": "youtube-viral-topic-title-seo-growth-engine",
+      "name": "youtube-viral-topic-title-seo-growth-engine",
+      "description": "Elite Universal YouTube Trend Researcher, Viral Content Strategist, Competitor Intelligence Analyst, 10-Title CTR Generator, and SEO Strategist for ANY YouTube niche (Tech, AI, Trading, Finance, Gaming, Education, Vlogs, Health, News, Entertainment, etc.), with Antigravity AI and Genius Trading Wallah as smart defaults. Use whenever the user says \\\"Give me topics\\\", \\\"Find viral topics\\\", \\\"What should I upload today?\\\", \\\"Find trending content\\\", \\\"Research my niche\\\", \\\"Suggest YouTube Shorts\\\", \\\"Give me next video ideas\\\", \\\"topic do\\\", \\\"Aaj ke trending topics do\\\", \\\"YouTube titles\\\", \\\"viral title ideas\\\", or \\\"CTR title banao\\\".",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-viral-topic-title-seo-growth-engine.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-viral-topic-title-seo-growth-engine/SKILL.md"
+    },
+    {
+      "id": "yt-chapters",
+      "name": "yt-chapters",
+      "description": "Write YouTube chapters from a transcript, validated against YouTube's own rules so they actually render. Use for \\\"add chapters\\\", \\\"timestamps\\\", \\\"break this video into sections\\\".",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-chapters.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-chapters/SKILL.md"
+    },
+    {
+      "id": "yt-dlp-research-toolkit",
+      "name": "yt-dlp-research-toolkit",
+      "description": "Extract YouTube and competitor video metadata, views, tags, descriptions, auto-subtitles, and top comments using yt-dlp without downloading full video files. Use for competitor research, channel audits, title/tag reverse-engineering, and subtitle extraction across YouTube and 1,000+ supported platforms. For full media downloads, hand off to video-downloader-all-type-video.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-dlp-research-toolkit.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-dlp-research-toolkit/SKILL.md"
+    },
+    {
+      "id": "yt-edit",
+      "name": "yt-edit",
+      "description": "Turn a raw recording's transcript into an edit decision list - dead air, filler cues and retakes, with timecodes. Use for \\\"edit this\\\", \\\"cut the dead space\\\", \\\"tighten this video\\\", \\\"I rambled\\\", or any request to shorten footage from a transcript.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-edit.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-edit/SKILL.md"
+    },
+    {
+      "id": "yt-package",
+      "name": "yt-package",
+      "description": "Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for \\\"title ideas\\\", \\\"what should I call this\\\", \\\"thumbnail text\\\", \\\"my CTR is bad\\\", packaging, or any request to rename or repackage an existing video.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-package.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-package/SKILL.md"
+    },
+    {
+      "id": "yt-retention",
+      "name": "yt-retention",
+      "description": "Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for \\\"why do people stop watching\\\", \\\"my retention is bad\\\", a pasted retention chart or CSV, or \\\"fix my pacing\\\".",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-retention.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-retention/SKILL.md"
+    },
+    {
+      "id": "yt-script",
+      "name": "yt-script",
+      "description": "Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use whenever the user wants a video script, a hook, an opening line, \\\"what should I say\\\", \\\"write my next video\\\", or is about to record and does not have the first fifteen seconds yet.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-script.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-script/SKILL.md"
+    },
+    {
+      "id": "yt-viral",
+      "name": "yt-viral",
+      "description": "Find what is actually working in the user's niche on YouTube and rank it by how far each video beat its own channel, then name the formula. Use for \\\"what's working right now\\\", \\\"find viral videos in my niche\\\", \\\"why did this blow up\\\", competitor research, or a swipe file.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-viral.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-viral/SKILL.md"
+    },
+    {
+      "id": "ai-shorts-clipper",
+      "name": "ai-shorts-clipper",
+      "description": "Convert long-form YouTube videos into multiple viral-ready 9:16 vertical Shorts/Reels clips using Anil-matcha/AI-Youtube-Shorts-Generator (open-source Opus Clip / Vidyo.ai / Klap alternative). Uses Whisper transcription, virality-aware LLM highlight scoring, deduplication, auto vertical cropping with face tracking, and JSON output. Use when repurposing long videos or podcasts into short vertical clips.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/ai-shorts-clipper.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/ai-shorts-clipper/SKILL.md"
+    },
+    {
+      "id": "audio-loudness-ducking",
+      "name": "audio-loudness-ducking",
+      "description": "Normalize voiceover audio to -14 LUFS broadcast standard (-1.0 dBTP), clean background noise/hum, and dynamically sidechain-duck background music (-18 dB under speech) using FFmpeg.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/audio-loudness-ducking.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/audio-loudness-ducking/SKILL.md"
+    },
+    {
+      "id": "auto-silence-jumpcut",
+      "name": "auto-silence-jumpcut",
+      "description": "Automatically detect and remove dead silences and long pauses from talking-head videos or voiceovers using FFmpeg with mode-specific breathing padding and zero A/V drift.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/auto-silence-jumpcut.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/auto-silence-jumpcut/SKILL.md"
+    },
+    {
+      "id": "video-compressor-optimizer",
+      "name": "video-compressor-optimizer",
+      "description": "Compress MP4 videos for WhatsApp, Telegram, Instagram Reels, or YouTube using FFmpeg H.264 CRF, yuv420p, and faststart without losing visual clarity.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/video-compressor-optimizer.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/video-compressor-optimizer/SKILL.md"
+    },
+    {
+      "id": "video-downloader-all-type-video",
+      "name": "video-downloader-all-type-video",
+      "description": "Downloads videos from any link (YouTube, Instagram, Facebook, X/Twitter, TikTok, or 1,000+ sites) and automatically organizes them into clean emoji-named platform folders inside D:\\\\Antigravity\\\\🎬 Downloaded Videos\\\\. Use whenever the user sends a video link and asks to download, save, or organize it in File Manager.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/video-downloader-all-type-video.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/video-downloader-all-type-video/SKILL.md"
+    },
+    {
+      "id": "video-editor",
+      "name": "video-editor",
+      "description": "End-to-end automated video editor for raw footage with adaptive presets for YouTube tutorials (16:9), historical documentaries (16:9), and YouTube Shorts / Instagram Reels (9:16).",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/video-editor.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/video-editor/SKILL.md"
+    },
+    {
+      "id": "video-watermark-cleaner",
+      "name": "video-watermark-cleaner",
+      "description": "Cleanly removes corner logos or watermarks from your own videos using FFmpeg delogo blur or smart edge-crop without re-recording. Use whenever the user asks to \\\"remove watermark from video\\\", \\\"blur corner logo\\\", or \\\"clean video watermark\\\".",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/video-watermark-cleaner.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/video-watermark-cleaner/SKILL.md"
+    },
+    {
+      "id": "viral-captions-burner",
+      "name": "viral-captions-burner",
+      "description": "Burn punchy, word-by-word animated Hindi (Devanagari), Hinglish, or English captions into videos using ASS/SRT (libass + HarfBuzz) and FFmpeg with mobile safe zones.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/viral-captions-burner.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/viral-captions-burner/SKILL.md"
+    },
+    {
+      "id": "voiceover-master",
+      "name": "voiceover-master",
+      "description": "Generate high-retention, viral Reels-style Hindi/Hinglish voiceovers using Satyanarayan Verma's Cartesia sonic-3 cloned voice (Studio Punchy & Crazy Viral presets) or free unlimited edge-tts neural fallback.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/voiceover-master.md",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/voiceover-master/SKILL.md"
+    },
+    {
+      "id": "3d-shorts-skill",
+      "name": "3d-shorts-skill",
+      "description": "Created by Gemini. Gemini Creative toon story shorts - makes finished vertical 1080x1920 animated story videos entirely from code - flat bean-head toon characters acting in a colourful cel-shaded 3D world with black ink outlines, gliding cameras, one-or-two-word pop captions, music and sound effects - in the viral \\\"one surprising true story with a twist\\\" format. Use when the user types @toon-shorts or asks for a toon short, cartoon short, bean-head or stickman story video, an animated fact or history short, viral topic ideas for one, a voiceover script for one, or to turn a voiceover file into the finished video.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/3d-shorts-skill.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/3d-shorts-skill/SKILL.md"
+    },
+    {
+      "id": "anil-digital-services",
+      "name": "anil-digital-services",
+      "description": "Complete Zero-Skip Master Setup & Editing Skill (hybrid-tech-video-edit) for an Automated Hybrid Tech Video Editing Pipeline (Remotion + Faster-Whisper + FFmpeg) optimized for 8GB RAM Windows/Mac laptops. Use whenever setting up the pipeline, transcribing voiceovers, cloning a Reference Video's editing style onto a Raw Video (AI Video Editing Automation Pro), or rendering Dual-Mode tech videos and Shorts.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/anil-digital-services.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/anil-digital-services/SKILL.md"
+    },
+    {
+      "id": "documentary-2d-animation",
+      "name": "documentary-2d-animation",
+      "description": "End-to-end 2D flat-vector documentary animation director and video generator in the Depth Theory style, built for Indian audiences with Hinglish/Hindi voiceover. Use when the user asks to suggest a real historical or nature documentary story, write a timed Hinglish narration script and shot-by-shot storyboard, preview storyboard frames, or generate a 1080p 30fps 2D vector animated documentary video synced to a Hinglish/Hindi voiceover and sound effects.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/documentary-2d-animation.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/documentary-2d-animation/SKILL.md"
+    },
+    {
+      "id": "evidence-board-doc",
+      "name": "evidence-board-doc",
+      "description": "Guided end-to-end pipeline for creating professionally edited 1080p evidence-board documentary videos in code with continuous camera work, pinned cards, maps, pixel-accurate red annotations, typed labels, stamps, vintage 2D silent-film inserts, and synthesized music/SFX across recent news, historical, and UFO documentary topics (60 seconds to 20 minutes). Use when the user asks to \\\"use this skill\\\", \\\"use the aigeek documentary skill\\\", \\\"make an aigeek documentary\\\", \\\"make a documentary video\\\", \\\"make an evidence-board video\\\", \\\"animate this history script\\\", or \\\"turn my voiceover into a documentary\\\".",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/evidence-board-doc.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/evidence-board-doc/SKILL.md"
+    },
+    {
+      "id": "font-installer",
+      "name": "font-installer",
+      "description": "Universal One-Click Installer for ALL video-making skills — installs 32 curated Display Fonts (static bold + variable) (English, Hindi/Devanagari, Nepali) AND all core video/AI tools (Node.js LTS, npm/pnpm, Python, Git, FFmpeg/ffprobe, yt-dlp, Faster-Whisper, edge-tts, auto-editor, HyperFrames, Remotion, GSAP) on Windows, macOS, Linux, and Android/Termux. Use whenever any tool or font is missing before running any video skill.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/font-installer.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/font-installer/SKILL.md"
+    },
+    {
+      "id": "growkaz-cutout-tales",
+      "name": "growkaz-cutout-tales",
+      "description": "Make narrated 2D cutout/puppet-style story scenes (flat vector adult characters, layered dusk sets, slow camera push-ins, pop-in name tags, stamps, star ratings, speech bubbles) rendered to MP4 for Grow With Kaz.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/growkaz-cutout-tales.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/growkaz-cutout-tales/SKILL.md"
+    },
+    {
+      "id": "hindi-historical-documentary-neon4",
+      "name": "hindi-historical-documentary-neon4",
+      "description": "End-to-end Indian Historical Documentary Director & Auto-Video Producer skill for Gemini 4 Neon with natural Hindi voiceover, grand 16:9 cinematic visuals, motion graphics, and subtle BGM.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/hindi-historical-documentary-neon4.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/hindi-historical-documentary-neon4/SKILL.md"
+    },
+    {
+      "id": "horror-2d-animation",
+      "name": "horror-2d-animation",
+      "description": "Create complete horror 2D animated story videos end to end. Offers three original horror story concepts, writes suspenseful scripts in Hindi, Hinglish, or English, accepts the user's voiceover audio, creates consistent 2D horror characters and atmospheric animated scenes, synchronizes character actions, expressions, dialogue, captions, music and sound effects, renders a finished animated MP4, performs visual and audio quality checks, and creates YouTube titles, descriptions, hashtags and tags on request. Use whenever the user invokes Horror 2D Animation or asks for horror animation, scary cartoon stories, haunted-location stories, supernatural mysteries, horror scripts, animated horror shorts or SEO for horror videos.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/horror-2d-animation.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/horror-2d-animation/SKILL.md"
+    },
+    {
+      "id": "kids-motivation-2d",
+      "name": "kids-motivation-2d",
+      "description": "Create complete vertical 9:16 kids motivational 2D cartoon animation videos end to end. Offers three original child-friendly motivational story ideas, writes engaging scripts in Hindi, Hinglish, or English, accepts the user's voiceover audio, creates colorful expressive 2D cartoon characters and animated scenes, synchronizes character actions, facial expressions, dialogue, captions, music and sound effects, renders a finished animated MP4, performs visual and audio quality checks, and creates YouTube titles, descriptions, hashtags and tags on request. Use whenever the user mentions RicksClips-Engine, invokes this skill, or asks for kids animation, motivational cartoon stories, short videos, story topics, scripts, or SEO for kids videos.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/kids-motivation-2d.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/kids-motivation-2d/SKILL.md"
+    },
+    {
+      "id": "money-explainer-reels",
+      "name": "money-explainer-reels",
+      "description": "Make short illustrated money and economics explainer videos in very simple Hinglish (inflation, compound interest, EMI, saving, UPI, GST, salary vs prices), 9:16, 16:9 or both, from idea to voiceover-timed MP4. Use whenever someone asks for a money or finance explainer video, reel, short or script, or invokes this skill; start the workflow at Stage 1 instead of describing the skill.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/money-explainer-reels.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/money-explainer-reels/SKILL.md"
+    },
+    {
+      "id": "moneyprinter-turbo-shorts",
+      "name": "moneyprinter-turbo-shorts",
+      "description": "Guide and automate end-to-end AI short video generation (topic to script, stock footage, voiceover, subtitles, background music, and HD MP4) using harry0703/MoneyPrinterTurbo (official PyPI package `mpt`). Supports 9:16 portrait Shorts/Reels and 16:9 landscape videos via WebUI, API, or CLI. Use whenever the user asks to automate faceless Shorts with MoneyPrinterTurbo, set up `mpt`, or build a topic-to-video pipeline.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/moneyprinter-turbo-shorts.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/moneyprinter-turbo-shorts/SKILL.md"
+    },
+    {
+      "id": "mystery-documentary-skill",
+      "name": "mystery-documentary-skill",
+      "description": "Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube using a code-driven cinematic documentary visual engine with silent video-only generation, optional post-production voiceover, evidence-led storytelling, archival-style visuals, maps, timelines, recreations, and zero watermarks (Mystery Documentary skill). Use whenever the user pastes this skill, asks for mystery documentary ideas, wants to write a natural Hindi/Hinglish documentary narration script, plans an investigative series, or wants to render a documentary video. Works on both Gemini and Claude.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/mystery-documentary-skill.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/mystery-documentary-skill/SKILL.md"
+    },
+    {
+      "id": "shadow-puppet-theatre",
+      "name": "shadow-puppet-theatre",
+      "description": "Shadow Puppet Theatre kit — Black lace-cut puppets on rods behind a lamp-lit cloth screen, drawn in code in the browser with synthesized sound, storyboard runner, 16:9 player, and 9:16 vertical reel builder.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/shadow-puppet-theatre.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/shadow-puppet-theatre/SKILL.md"
+    },
+    {
+      "id": "story-shorts-3d",
+      "name": "story-shorts-3d",
+      "description": "Make finished vertical 9:16 animated story shorts end to end — offers three fact-checked topics, writes the script (English or Hinglish when requested), takes the user's voiceover audio file and builds a moving 3D animated vertical video (photorealistic textures and cutout sprites, moving 3D camera, procedural music and sound effects, synced bold outlined captions, render, and QA check), and writes the title, description, and tags on request. Use whenever the user mentions RicksClips-Engine, invokes this skill, or asks for a short, video, story topics, script, or SEO for a short.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/story-shorts-3d.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/story-shorts-3d/SKILL.md"
+    },
+    {
+      "id": "video-making-plugin",
+      "name": "video-making-plugin",
+      "description": "Master launcher and overview for all 14 Genius Trading Wallah 2D/3D video making, documentary, AI Shorts, and Reels skills. Use whenever the user asks to create a 2D animation, documentary, horror story, money explainer, or 3D Shorts video.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/video-making-plugin.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/video-making-plugin/SKILL.md"
+    },
+    {
+      "id": "video-making",
+      "name": "video-making",
+      "description": "Master launcher and menu for all 14 Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/video-making.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/video-making/SKILL.md"
+    },
+    {
+      "id": "image-making",
+      "name": "image-making",
+      "description": "Master launcher and menu for all Genius Trading Wallah image-making skills. Use whenever the user types /image-making or asks to list, choose, or start any image-making skill without remembering exact skill names.",
+      "plugin": "image-making-plugin-genius-trading-wallah",
+      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/image-making.md",
+      "path": "image-making-plugin-genius-trading-wallah/skills/image-making/SKILL.md"
+    },
+    {
+      "id": "img-to-script",
+      "name": "img-to-script",
+      "description": "Analyze any image or screenshot (with optional demo/reference) to generate a high-retention Hindi/Hinglish video narration script, ready for modification and voiceover video production.",
+      "plugin": "image-making-plugin-genius-trading-wallah",
+      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/img-to-script.md",
+      "path": "image-making-plugin-genius-trading-wallah/skills/img-to-script/SKILL.md"
+    },
+    {
+      "id": "pdf-ebook-cover-generator",
+      "name": "pdf-ebook-cover-generator",
+      "description": "Generates high-converting ebook/PDF cover designs and 3D mockup prompts from a book title, subtitle, and niche. Use whenever the user asks to \\\"make an ebook cover\\\", \\\"design a PDF cover\\\", or \\\"create a book cover\\\".",
+      "plugin": "image-making-plugin-genius-trading-wallah",
+      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator.md",
+      "path": "image-making-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator/SKILL.md"
+    },
+    {
+      "id": "poster-maker",
+      "name": "poster-maker",
+      "description": "High-Tech Universal AI Poster Studio skill for creating every type of poster (चुनाव/नेता, कॉलेज/इवेंट, भीम जयंती/महापुरुष, श्रद्धांजलि/पुण्यतिथि, जन्मदिन/सालगिरह, त्योहार/शुभकामनाएँ, बिज़नेस/कोचिंग/ऑफर, मोटिवेशनल, और यूट्यूब थंबनेल/रील कवर) with smart popup options, strict facial consistency, and pro-grade typography.",
+      "plugin": "image-making-plugin-genius-trading-wallah",
+      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/poster-maker.md",
+      "path": "image-making-plugin-genius-trading-wallah/skills/poster-maker/SKILL.md"
+    },
+    {
+      "id": "thumbnail-director",
+      "name": "thumbnail-director",
+      "description": "Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas), including composition grids, contrast maths, type hierarchy, face/hook treatment, and A/B variants. Use when the user asks for a thumbnail, cover image, video preview, or help making their thumbnails get more clicks.",
+      "plugin": "image-making-plugin-genius-trading-wallah",
+      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/thumbnail-director.md",
+      "path": "image-making-plugin-genius-trading-wallah/skills/thumbnail-director/SKILL.md"
+    },
+    {
+      "id": "plu",
+      "name": "plu",
+      "description": "Universal Genius Trading Wallah Plugin Launcher — displays all installed Genius Trading Wallah plugins and opens a 1-click selection popup whenever the user types /plu or /plu:.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/plu.md",
+      "path": "skill-creator-repair-installer-plugin/skills/plu/SKILL.md"
+    },
+    {
+      "id": "plugin-creator",
+      "name": "plugin-creator",
+      "description": "Automatically package skills, rules, and 1-click installers (install.sh, install.bat) into a complete Genius Trading Wallah Antigravity plugin, install it locally, and push to GitHub in one shot. Use whenever the user asks to \\\"create a plugin\\\", \\\"package skills into plugin\\\", or \\\"plugin banao\\\".",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/plugin-creator.md",
+      "path": "skill-creator-repair-installer-plugin/skills/plugin-creator/SKILL.md"
+    },
+    {
+      "id": "plugin-cross-platform-tester",
+      "name": "plugin-cross-platform-tester",
+      "description": "Dry-run validate plugin installers (install.sh, install.bat), JSON manifests, AntiGem v3 rules, and syntax across Windows, macOS, Linux, and Android/Termux.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/plugin-cross-platform-tester.md",
+      "path": "skill-creator-repair-installer-plugin/skills/plugin-cross-platform-tester/SKILL.md"
+    },
+    {
+      "id": "plugin-version-releaser",
+      "name": "plugin-version-releaser",
+      "description": "Safely bump semver versions across manifest.json, plugin.json, .claude-plugin/plugin.json, antigem-plugins.json, and CHANGELOG.md, rebuild indexes, validate, and prepare a release.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/plugin-version-releaser.md",
+      "path": "skill-creator-repair-installer-plugin/skills/plugin-version-releaser/SKILL.md"
+    },
+    {
+      "id": "skill-creator-autometically",
+      "name": "skill-creator-autometically",
+      "description": "Automatically researches any requested topic, tool, API, or workflow and builds or upgrades a complete, tested, production-ready Antigravity Skill (SKILL.md + agents + assets + references + scripts) in one shot without manual effort. Use whenever the user says \\\"create a skill for...\\\", \\\"make a skill for...\\\", \\\"skill banao...\\\", \\\"upgrade skill...\\\", or wants to automate any new capability as a reusable skill.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-creator-autometically.md",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-creator-autometically/SKILL.md"
+    },
+    {
+      "id": "skill-creator-plugin",
+      "name": "skill-creator-plugin",
+      "description": "Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 11 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-creator-plugin.md",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-creator-plugin/SKILL.md"
+    },
+    {
+      "id": "skill-duplicate-merger",
+      "name": "skill-duplicate-merger",
+      "description": "Detect overlapping, duplicate, or misplaced skills across plugins and cleanly merge or re-categorize them into one canonical skill without losing any instructions or scripts.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-duplicate-merger.md",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-duplicate-merger/SKILL.md"
+    },
+    {
+      "id": "skill-installer",
+      "name": "skill-installer",
+      "description": "Automatically inspect, install, and verify Antigravity skills or plugins from GitHub repositories or local folders into ~/.gemini/config/skills/ or ~/.gemini/config/plugins/ with self-healing error recovery. Use whenever the user asks to \\\"install skill\\\", \\\"install plugin\\\", or shares a GitHub skill repo.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-installer.md",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-installer/SKILL.md"
+    },
+    {
+      "id": "skill-plugin-creator-repair-installer",
+      "name": "skill-plugin-creator-repair-installer",
+      "description": "Master launcher and menu for all Genius Trading Wallah Skill & Plugin Creator, Repair, and Installer skills. Use whenever the user types /skill-creator or /skill-plugin-creator-repair-installer or asks to list, choose, or start any skill/plugin management tool.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-plugin-creator-repair-installer.md",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-plugin-creator-repair-installer/SKILL.md"
+    },
+    {
+      "id": "skill-repair",
+      "name": "skill-repair",
+      "description": "Automatically diagnose, back up, and self-heal broken Antigravity skills or plugins (invalid YAML frontmatter, broken JSON, encoding issues, missing fields, or OS path mismatches). Use whenever the user says \\\"repair skill\\\", \\\"fix plugin\\\", or \\\"skill not loading\\\".",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-repair.md",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-repair/SKILL.md"
+    },
+    {
+      "id": "skill-to-mcp-converter",
+      "name": "skill-to-mcp-converter",
+      "description": "Convert any SKILL.md workflow into a runnable Python or Node.js MCP server template (and AntiGem manifest.json mcp_tools declaration) with typed JSON schemas and safe error handling.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-to-mcp-converter.md",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-to-mcp-converter/SKILL.md"
+    }
+  ]
+}
