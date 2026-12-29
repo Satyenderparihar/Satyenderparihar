@@ -35,10 +35,9 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 > *नीचे सभी उपयोगी रिपोजिटरीज़ को उनकी विशेषज्ञता और डोमेन के आधार पर 7 मुख्य श्रेणियों में व्यवस्थित किया गया है (Auto-Synced via GitHub Actions):*
 
 ### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
-| Repository / Folder | Description & Highlights | Core Stack | Status |
+| Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**genius-trading-wallah-plugins**](./genius-trading-wallah-plugins/) | ⚡ Lightweight Genius Trading Wallah AntiGem & Antigravity plugin repository (10 plugins, 87 skills, 55 live MCP tools) — [README](./genius-trading-wallah-plugins/README.md) | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
-| [**genius-trading-wallah-plugins-bundles**](./genius-trading-wallah-plugins-bundles/) | ⚡ Complete Genius Trading Wallah Plugin Bundles (`antigem_plugins` & `genius-trading-wallah-plugins`) — [README](./genius-trading-wallah-plugins-bundles/README.md) | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
+| [**genius-trading-wallah-plugins**](https://github.com/Satyenderparihar/genius-trading-wallah-plugins) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
 
 ---
 
@@ -52,6 +51,8 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**heavy-plugins**](https://github.com/Satyenderparihar/heavy-plugins) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
+| [**antigem_plugins**](https://github.com/Satyenderparihar/antigem_plugins) | ⚡ Open-source project. | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**all-repos**](https://github.com/Satyenderparihar/all-repos) | ⚡ Archive of old repos | HTML | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
 ---
