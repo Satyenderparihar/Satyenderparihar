@@ -53,7 +53,6 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 |---|---|---|:---:|
 | [**heavy-plugins**](https://github.com/Satyenderparihar/heavy-plugins) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**antigem_plugins**](https://github.com/Satyenderparihar/antigem_plugins) | ⚡ Open-source project. | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
-| [**all-repos**](https://github.com/Satyenderparihar/all-repos) | ⚡ Archive of old repos | HTML | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
 ---
 
