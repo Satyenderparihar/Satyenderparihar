@@ -44,7 +44,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### ⚡ 4. Workflow Automation & Low-Code Pipelines (वर्कफ़्लो ऑटोमेशन)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
-| [**projects-manager**](https://github.com/Satyenderparihar/projects-manager) | ⚡ Public repository for managing projects, Telegram bots, notes, and automation scripts | HTML | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
+| [**projects-manager**](https://github.com/Satyenderparihar/projects-manager) | ⚡ Public repository for managing projects, Telegram bots, notes, and automation scripts | Python | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
 
 ---
 
