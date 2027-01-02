@@ -34,16 +34,10 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 
 > *नीचे सभी उपयोगी रिपोजिटरीज़ को उनकी विशेषज्ञता और डोमेन के आधार पर 7 मुख्य श्रेणियों में व्यवस्थित किया गया है (Auto-Synced via GitHub Actions):*
 
-### 📈 1. Financial Markets & Trading Systems (ट्रेडिंग एवं फिनटेक)
-| Repository | Description & Highlights | Core Stack | Status |
-|---|---|---|:---:|
-| [**genius-trading-wallah-plugins**](https://github.com/Satyenderparihar/genius-trading-wallah-plugins) | ⚡ Open-source project. | Python | ![Trading](https://img.shields.io/badge/Trading-00ff88?style=flat-square) |
-
----
-
 ### ⚡ 4. Workflow Automation & Low-Code Pipelines (वर्कफ़्लो ऑटोमेशन)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**poster-collage-reel-edit**](https://github.com/Satyenderparihar/poster-collage-reel-edit) | ⚡ Private repo: poster-collage-reel-edit skill (extracted + .skill) and 5 rendered/reference reels | Python | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
 | [**projects-manager**](https://github.com/Satyenderparihar/projects-manager) | ⚡ Public repository for managing projects, Telegram bots, notes, and automation scripts | Python | ![Automation](https://img.shields.io/badge/Automation-00ff88?style=flat-square) |
 
 ---
@@ -51,6 +45,7 @@ I am on an unyielding mission to bridge the gap between institutional market mec
 ### 🎬 8. YouTube Automation & Social Media Bots (यूट्यूब एवं मीडिया बॉट्स)
 | Repository | Description & Highlights | Core Stack | Status |
 |---|---|---|:---:|
+| [**GTW-Plugins**](https://github.com/Satyenderparihar/GTW-Plugins) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**heavy-plugins**](https://github.com/Satyenderparihar/heavy-plugins) | ⚡ Open-source project. | Python | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 | [**antigem_plugins**](https://github.com/Satyenderparihar/antigem_plugins) | ⚡ Open-source project. | JavaScript | ![YouTube Bot](https://img.shields.io/badge/YouTube%20Bot-ff0000?style=flat-square) |
 
